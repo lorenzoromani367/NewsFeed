@@ -8,7 +8,68 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:19:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:52:01 +0000</lastBuildDate>
+    <item>
+      <title>Autistici/Inventati: dominio contro dominio</title>
+      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/76c84df670dc04d8.html</link>
+      <description>Il 26 agosto 2026 il governo degli Stati Uniti ha emesso un ordine esecutivo che ha designato il collettivo Autistici/Inventati (A/I) come organizzazione terroristica, revocando il dominio di primo livello .org gestito dal PIR e chiudendo autistici.org . I server fisici, sparsi in diversi paesi, non sono stati sequestrati perché ciò richiedeva la collaborazione dei governi locali; per mantenere i servizi il collettivo ha reindirizzato i contenuti su inventati.org . L’ordine ha inoltre provocato la sospensione del conto corrente da parte di Banca Etica, limitando l’accesso a circuiti internazionali come Mastercard e VISA.
+
+Dopo due settimane di ricerca di soluzioni, il 9 settembre A/I ha annunciato la chiusura definitiva, non come resa ma per “restare umani” di fronte a una designazione che poteva generare responsabilità penali o finanziarie per chiunque interagisse con il collettivo. Il 14 ottobre la polizia olandese ha sequestrato un server ad Amsterdam, ormai inattivo, dimostrando la volontà degli USA di reprimere infrastrutture digitali alternative con la complicità europea.
+
+L’attacco ha colpito soprattutto noblogs , la piattaforma di blog di A/I con circa 20 000 blog, lasciando migliaia di utenti senza email, mailing‑list e newsletter. In Italia, il sottobosco di server autogestiti e hacklab ha offerto una prima via di fuga, ma la chiusura di A/I evidenzia la fragilità del web libero: basta l’ordinanza di un singolo governo per mettere in crisi le infrastrutture alternative, minacciando la democrazia digitale e spingendo verso una dipendenza dalle Big Tech.
+
+L’autore sottolinea la necessità di “tornitori, fresatori, fabbri, falegnami, agricoltori, insegnanti… degli umani piuttosto che delle macchine”, auspicando un futuro in cui si combinino più figure umane e più server autogestiti. Evidenzia che le Big Tech, rendendo i loro servizi più “energivori” con feature AI, aumentano il consumo energetico, mentre i sistemi proprietari sono sicuri solo quanto l’azienda che ne detiene il codice; se questa fallisce o viene acquisita, il software può morire o mutare. Al contrario, i sistemi non‑proprietari, pur richiedendo manutenzione, restano accessibili e possono essere ripresi anche se la comunità originaria si ritira.
+
+La convivialità di uno strumento digitale dipende dalle persone che lo usano: per alcuni basta un blog e una casella email su *autistici* per sentirsi parte di una comunità; altri chiedono assemblee “a‑periodiche e consultive”, come quelle del collettivo Bida, o la partecipazione attiva alla gestione tecnica. L’autore rimane aperto a tutte le opzioni, vedendo le “tecnologie conviviali” come ideali per esperimenti variabili, non come una rigida direzione tecno‑politica.
+
+Negli inizi dell’hacktivismo italiano, mediattivismo e ironia comunicativa andavano di pari passo; oggi l’ironia è più interna a *hackmeeting*, mentre la comunicazione esterna è affidata a singoli hacklab o individui. Si è passati da slide frontali a format più interattivi, cercando un linguaggio non‑tecnico per avvicinare nuove comunità al mondo nerd in modo continuativo.
+
+L’invito è pratico: creare e gestire server autogestiti reali, non metaforici, coinvolgendo chi ha competenze tecniche e chi, pur non avendole, può normalizzare queste tecnologie nella pratica politica. Un server autogestito è quindi un gesto controculturale, con scelte politiche e sociali su cosa sia la tecnologia e perché.
+
+• Designazione di A/I come organizzazione terroristica e chiusura di autistici.org da parte degli USA.
+
+• Reindirizzamento su inventati.org , sospensione del conto corrente e chiusura definitiva il 9 settembre.
+
+• Sequestro di un server ad Amsterdam il 14 ottobre, dimostrando la cooperazione europea.
+
+• Impatto su noblogs e dimostrazione della vulnerabilità delle infrastrutture digitali alternative.
+
+• Promozione di server autogestiti, tecnologie non‑proprietarie e partecipazione comunitaria come risposta controculturale.</description>
+      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Gli Asini | <strong>Ambito:</strong> <em>Cultura</em></p>
+    <hr>
+    <p><a class="zoom" href="https://gliasinirivista.org/wp-content/uploads/IMG_7545.JPG-scaled-e1796164397362.jpeg"><img src="https://gliasinirivista.org/wp-content/uploads/IMG_7545.JPG-scaled-e1796164397362.jpeg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <p>Il 26 agosto 2026 il governo degli Stati Uniti ha emesso un ordine esecutivo che ha designato il collettivo Autistici/Inventati (A/I) come organizzazione terroristica, revocando il dominio di primo livello <strong>.org</strong> gestito dal PIR e chiudendo <em>autistici.org</em>. I server fisici, sparsi in diversi paesi, non sono stati sequestrati perché ciò richiedeva la collaborazione dei governi locali; per mantenere i servizi il collettivo ha reindirizzato i contenuti su <em>inventati.org</em>. L’ordine ha inoltre provocato la sospensione del conto corrente da parte di Banca Etica, limitando l’accesso a circuiti internazionali come Mastercard e VISA.</p>
+
+<p>Dopo due settimane di ricerca di soluzioni, il 9 settembre A/I ha annunciato la chiusura definitiva, non come resa ma per “restare umani” di fronte a una designazione che poteva generare responsabilità penali o finanziarie per chiunque interagisse con il collettivo. Il 14 ottobre la polizia olandese ha sequestrato un server ad Amsterdam, ormai inattivo, dimostrando la volontà degli USA di reprimere infrastrutture digitali alternative con la complicità europea.</p>
+
+<p>L’attacco ha colpito soprattutto <em>noblogs</em>, la piattaforma di blog di A/I con circa 20 000 blog, lasciando migliaia di utenti senza email, mailing‑list e newsletter. In Italia, il sottobosco di server autogestiti e hacklab ha offerto una prima via di fuga, ma la chiusura di A/I evidenzia la fragilità del web libero: basta l’ordinanza di un singolo governo per mettere in crisi le infrastrutture alternative, minacciando la democrazia digitale e spingendo verso una dipendenza dalle Big Tech.</p>
+
+<p>L’autore sottolinea la necessità di “tornitori, fresatori, fabbri, falegnami, agricoltori, insegnanti… degli umani piuttosto che delle macchine”, auspicando un futuro in cui si combinino più figure umane e più server autogestiti. Evidenzia che le Big Tech, rendendo i loro servizi più “energivori” con feature AI, aumentano il consumo energetico, mentre i sistemi proprietari sono sicuri solo quanto l’azienda che ne detiene il codice; se questa fallisce o viene acquisita, il software può morire o mutare. Al contrario, i sistemi non‑proprietari, pur richiedendo manutenzione, restano accessibili e possono essere ripresi anche se la comunità originaria si ritira.</p>
+
+<p>La convivialità di uno strumento digitale dipende dalle persone che lo usano: per alcuni basta un blog e una casella email su *autistici* per sentirsi parte di una comunità; altri chiedono assemblee “a‑periodiche e consultive”, come quelle del collettivo Bida, o la partecipazione attiva alla gestione tecnica. L’autore rimane aperto a tutte le opzioni, vedendo le “tecnologie conviviali” come ideali per esperimenti variabili, non come una rigida direzione tecno‑politica.</p>
+
+<p>Negli inizi dell’hacktivismo italiano, mediattivismo e ironia comunicativa andavano di pari passo; oggi l’ironia è più interna a *hackmeeting*, mentre la comunicazione esterna è affidata a singoli hacklab o individui. Si è passati da slide frontali a format più interattivi, cercando un linguaggio non‑tecnico per avvicinare nuove comunità al mondo nerd in modo continuativo.</p>
+
+<p>L’invito è pratico: creare e gestire server autogestiti reali, non metaforici, coinvolgendo chi ha competenze tecniche e chi, pur non avendole, può normalizzare queste tecnologie nella pratica politica. Un server autogestito è quindi un gesto controculturale, con scelte politiche e sociali su cosa sia la tecnologia e perché.</p>
+
+<ol>
+<li>Designazione di A/I come organizzazione terroristica e chiusura di <em>autistici.org</em> da parte degli USA.</li>
+<li>Reindirizzamento su <em>inventati.org</em>, sospensione del conto corrente e chiusura definitiva il 9 settembre.</li>
+<li>Sequestro di un server ad Amsterdam il 14 ottobre, dimostrando la cooperazione europea.</li>
+<li>Impatto su <em>noblogs</em> e dimostrazione della vulnerabilità delle infrastrutture digitali alternative.</li>
+<li>Promozione di server autogestiti, tecnologie non‑proprietarie e partecipazione comunitaria come risposta controculturale.</li>
+</ol>
+    <p><a class="zoom" href="https://gliasinirivista.org/wp-content/uploads/IMG_7545.JPG-1378x2048.jpeg"><img src="https://gliasinirivista.org/wp-content/uploads/IMG_7545.JPG-1378x2048.jpeg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <hr>
+    <p><a href="https://gliasinirivista.org/autistici-inventati-dominio-contro-dominio/">Leggi originale su Gli Asini &rarr;</a></p></div>]]></content:encoded>
+      <guid isPermaLink="false">v18_https://gliasinirivista.org/autistici-inventati-dominio-contro-dominio/</guid>
+      <enclosure url="https://gliasinirivista.org/wp-content/uploads/IMG_7545.JPG-scaled-e1796164397362.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 02 Dec 2026 13:50:59 +0000</pubDate>
+      <media:group>
+        <media:content url="https://gliasinirivista.org/wp-content/uploads/IMG_7545.JPG-scaled-e1796164397362.jpeg" type="image/jpeg" medium="image"/>
+        <media:thumbnail url="https://gliasinirivista.org/wp-content/uploads/IMG_7545.JPG-scaled-e1796164397362.jpeg"/>
+      </media:group>
+    </item>
     <item>
       <title>Frans Masereel: alle origini del graphic novel. Un fait divers</title>
       <link>https://lorenzoromani367.github.io/NewsFeed/articoli/32428fe9533d0e48.html</link>
