@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:39:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:01:29 +0000</lastBuildDate>
     <item>
       <title>Aperture (Reviews): In France, an Exhibition Focuses on the Power of Truth</title>
       <link>https://lorenzoromani367.github.io/NewsFeed/articoli/66f9d9f6a09bda32.html</link>
@@ -1590,155 +1590,6 @@ Aperture è descritta come un editore senza scopo di lucro dedicato a creare int
       </media:group>
     </item>
     <item>
-      <title>IrpiMedia (Inchieste): Online 55mila password di forze dell’ordine e ministeri, anche la PEC del caso Revolut</title>
-      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/ae220e4c5d2b3dce.html</link>
-      <description>Gli esperti di Abissi Group , società sarda di cybersecurity, hanno individuato oltre 55 000 credenziali di accesso ai sistemi informatici delle forze dell’ordine (Carabinieri, Polizia di Stato, Guardia di Finanza) e dei ministeri italiani (Interno, Difesa, Giustizia). Analizzando i domini di queste istituzioni, hanno rilevato in totale 79 828 credenziali , comprese quelle dei portali di servizi ai cittadini; non è possibile stabilire quante siano ancora valide.
-
-Tra le credenziali trovate, più di 12 000 riguardano servizi interni delle amministrazioni, 134 sono collegate a piattaforme professionali come Cellebrite e Magnet Forensics, e il 64 % proviene da archivi sottratti tramite infostealer, malware offerti come Malware‑as‑a‑Service. Un archivio di un singolo dispositivo può costare tra 2 e 20 dollari .
-
-Il caso più eclatante riguarda una truffa a Revolut : gli hacker, sfruttando la PEC della prefettura di Reggio Calabria , hanno ottenuto dati personali e finanziari di 680 clienti . Le credenziali della PEC sono state diffuse su Telegram dal 16 dicembre 2025 , più di tre mesi prima dell’attacco, consentendo l’invio di un falso ordine europeo d’indagine.
-
-L’analista Luca Monni , responsabile cybersicurezza di Abissi, sottolinea che la compromissione di un singolo account istituzionale può generare conseguenze ben oltre l’amministrazione coinvolta, poiché le credenziali rimangono disponibili indefinitamente nei mercati criminali, favorendo ulteriori attacchi.
-
-Per prevenire nuove violazioni, i ricercatori propongono:
-
-• l’adozione dell’autenticazione a più fattori (non attiva nella casella PEC della prefettura);
-
-• il monitoraggio centralizzato degli accessi ai sistemi informatici;
-
-• la possibilità di revocare da remoto le sessioni di autenticazione degli utenti;
-
-• la creazione di canali dedicati per la condivisione tempestiva di informazioni sulle compromissioni tra società di cybersecurity, ricercatori indipendenti e istituzioni.
-
-Rimane incerta l’esistenza di sistemi di monitoraggio delle credenziali del personale nei circuiti criminali a livello nazionale, la loro eventuale coordinazione centrale e le procedure attuate dopo una segnalazione. Il caso Revolut evidenzia inoltre che la semplice provenienza di una richiesta da una PEC istituzionale non garantisce la legittimità della domanda né l’autenticità degli atti allegati, un problema aggravato dalla diffusione di attacchi di ingegneria sociale basati sull’intelligenza artificiale.
-
-Punti chiave:
-
-• Scoperta di 79 828 credenziali, di cui oltre 55 000 appartenenti a forze dell’ordine e ministeri.
-
-• Il 64 % delle credenziali proviene da archivi rubati tramite infostealer.
-
-• Truffa a Revolut: 680 clienti colpiti tramite PEC della prefettura di Reggio Calabria, con credenziali diffuse su Telegram dal 16 dicembre 2025.
-
-• Raccomandazioni: autenticazione a più fattori, monitoraggio centralizzato, revoca remota delle sessioni e canali di condivisione delle informazioni.
-
-• La legittimità di una PEC istituzionale non è più una garanzia di autenticità, soprattutto con l’aumento di attacchi di ingegneria sociale IA.</description>
-      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> IrpiMedia (Inchieste) | <strong>Ambito:</strong> <em>Inchiesta</em></p>
-    <hr>
-    <p><a class="zoom" href="https://www.irpimedia.eu/wp-content/uploads/2026/12/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut-cover.webp"><img src="https://www.irpimedia.eu/wp-content/uploads/2026/12/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut-cover.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
-    <p>Gli esperti di <strong>Abissi Group</strong>, società sarda di cybersecurity, hanno individuato oltre <strong>55 000 credenziali di accesso</strong> ai sistemi informatici delle forze dell’ordine (Carabinieri, Polizia di Stato, Guardia di Finanza) e dei ministeri italiani (Interno, Difesa, Giustizia). Analizzando i domini di queste istituzioni, hanno rilevato in totale <strong>79 828 credenziali</strong>, comprese quelle dei portali di servizi ai cittadini; non è possibile stabilire quante siano ancora valide.</p>  
-<p>Tra le credenziali trovate, più di <strong>12 000</strong> riguardano servizi interni delle amministrazioni, <strong>134</strong> sono collegate a piattaforme professionali come Cellebrite e Magnet Forensics, e il <strong>64 %</strong> proviene da archivi sottratti tramite infostealer, malware offerti come Malware‑as‑a‑Service. Un archivio di un singolo dispositivo può costare tra <strong>2 e 20 dollari</strong>.</p>  
-<p>Il caso più eclatante riguarda una truffa a <strong>Revolut</strong>: gli hacker, sfruttando la <strong>PEC della prefettura di Reggio Calabria</strong>, hanno ottenuto dati personali e finanziari di <strong>680 clienti</strong>. Le credenziali della PEC sono state diffuse su Telegram dal <strong>16 dicembre 2025</strong>, più di tre mesi prima dell’attacco, consentendo l’invio di un falso ordine europeo d’indagine.</p>  
-<p>L’analista <strong>Luca Monni</strong>, responsabile cybersicurezza di Abissi, sottolinea che la compromissione di un singolo account istituzionale può generare conseguenze ben oltre l’amministrazione coinvolta, poiché le credenziali rimangono disponibili indefinitamente nei mercati criminali, favorendo ulteriori attacchi.</p>  
-<p>Per prevenire nuove violazioni, i ricercatori propongono:</p>  
-<ol>  
-<li>l’adozione dell’autenticazione a più fattori (non attiva nella casella PEC della prefettura);</li>  
-<li>il monitoraggio centralizzato degli accessi ai sistemi informatici;</li>  
-<li>la possibilità di revocare da remoto le sessioni di autenticazione degli utenti;</li>  
-<li>la creazione di canali dedicati per la condivisione tempestiva di informazioni sulle compromissioni tra società di cybersecurity, ricercatori indipendenti e istituzioni.</li>  
-</ol>  
-<p>Rimane incerta l’esistenza di sistemi di monitoraggio delle credenziali del personale nei circuiti criminali a livello nazionale, la loro eventuale coordinazione centrale e le procedure attuate dopo una segnalazione. Il caso Revolut evidenzia inoltre che la semplice provenienza di una richiesta da una PEC istituzionale non garantisce la legittimità della domanda né l’autenticità degli atti allegati, un problema aggravato dalla diffusione di attacchi di ingegneria sociale basati sull’intelligenza artificiale.</p>  
-<p><strong>Punti chiave:</strong></p>  
-<ol>  
-<li>Scoperta di 79 828 credenziali, di cui oltre 55 000 appartenenti a forze dell’ordine e ministeri.</li>  
-<li>Il 64 % delle credenziali proviene da archivi rubati tramite infostealer.</li>  
-<li>Truffa a Revolut: 680 clienti colpiti tramite PEC della prefettura di Reggio Calabria, con credenziali diffuse su Telegram dal 16 dicembre 2025.</li>  
-<li>Raccomandazioni: autenticazione a più fattori, monitoraggio centralizzato, revoca remota delle sessioni e canali di condivisione delle informazioni.</li>  
-<li>La legittimità di una PEC istituzionale non è più una garanzia di autenticità, soprattutto con l’aumento di attacchi di ingegneria sociale IA.</li>  
-</ol>
-    <p><a class="zoom" href="https://www.irpimedia.eu/wp-content/uploads/2026/09/dataflow-cyber-armi-intelligence-israeliana-cover-640x400.webp"><img src="https://www.irpimedia.eu/wp-content/uploads/2026/09/dataflow-cyber-armi-intelligence-israeliana-cover-640x400.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.irpimedia.eu/wp-content/uploads/2026/09/banca-revolut-hacker-furto-dati-cover-640x400.webp"><img src="https://www.irpimedia.eu/wp-content/uploads/2026/09/banca-revolut-hacker-furto-dati-cover-640x400.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.irpimedia.eu/wp-content/uploads/2026/09/riconoscimento-facciale-stadio-olimpico-roma-640x400.webp"><img src="https://www.irpimedia.eu/wp-content/uploads/2026/09/riconoscimento-facciale-stadio-olimpico-roma-640x400.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.irpimedia.eu/wp-content/uploads/2026/11/spyware-falsa-app-del-viminale-prendeva-di-mira-richiedenti-asilo-cover-640x400.webp"><img src="https://www.irpimedia.eu/wp-content/uploads/2026/11/spyware-falsa-app-del-viminale-prendeva-di-mira-richiedenti-asilo-cover-640x400.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.irpimedia.eu/wp-content/uploads/2026/11/il-mercato-nero-dei-gas-refrigeranti-sfida-le-restrizioni-europee-cover-640x400.webp"><img src="https://www.irpimedia.eu/wp-content/uploads/2026/11/il-mercato-nero-dei-gas-refrigeranti-sfida-le-restrizioni-europee-cover-640x400.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.irpimedia.eu/wp-content/uploads/2026/11/braccialetto-antistalking-il-ministero-non-sa-se-protegge-le-donne-640x400.webp"><img src="https://www.irpimedia.eu/wp-content/uploads/2026/11/braccialetto-antistalking-il-ministero-non-sa-se-protegge-le-donne-640x400.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.irpimedia.eu/wp-content/uploads/2026/11/ucraina-droni-lungo-raggio-contro-russia-cover-640x400.webp"><img src="https://www.irpimedia.eu/wp-content/uploads/2026/11/ucraina-droni-lungo-raggio-contro-russia-cover-640x400.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
-    <hr>
-    <p><a href="https://www.irpimedia.eu/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut/">Leggi originale su IrpiMedia (Inchieste) &rarr;</a></p></div>]]></content:encoded>
-      <guid isPermaLink="false">v18_https://www.irpimedia.eu/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut/</guid>
-      <enclosure url="https://www.irpimedia.eu/wp-content/uploads/2026/12/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut-cover.webp" length="0" type="image/webp"/>
-      <pubDate>Fri, 04 Dec 2026 10:15:46 +0000</pubDate>
-      <media:group>
-        <media:content url="https://www.irpimedia.eu/wp-content/uploads/2026/12/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut-cover.webp" type="image/webp" medium="image"/>
-        <media:thumbnail url="https://www.irpimedia.eu/wp-content/uploads/2026/12/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut-cover.webp"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Narratively: I Ragazzi Perduti</title>
-      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/4815f4b06d5d2df6.html</link>
-      <description>Il 8 dicembre 1941 quattro giovani si trovavano sulla spiaggia di Howland Island, impegnati nella pulizia di pesci da essiccare, quando sentirono un ronzio sconosciuto. Il 26‑enne Joe Keliʻihahanui avvistò nove bombardieri giapponesi in formazione; pochi istanti dopo l’isola fu colpita da una pioggia di bombe, mentre gli altri tre uomini – Richard “Dickey” Whaley, Elvin Kanaina Mattson e T. W. Bederman – cercavano riparo. Nessuno dei quattro possedeva armi; rimasero isolati ai margini del mondo, testimoni di un attacco che precedeva la notizia di Pearl Harbor.
-
-Questi giovani, di età compresa tra 17 e 27 anni, erano parte di una storia di sfruttamento iniziata negli anni‑1930. Con l’avvento del trasporto aereo trans‑oceano, il Dipartimento del Commercio iniziò a cercare punti di rifornimento lungo la rotta per l’Australia. L’espansione giapponese rese le isole remote strategicamente importanti (Midway, Tarawa, Iwo Jima). Per legittimare il possesso, gli Stati Uniti dovettero stabilire una presenza abitata: nel 1935 fu lanciato un programma segreto, formalizzato dal presidente Roosevelt con l’Executive Order 7368 del maggio 1936, noto come American Equatorial Islands Colonization Project . Le isole Baker, Howland e Jarvis furono poste sotto il Dipartimento dell’Interno; due anni dopo lo stesso accadde per Canton ed Enderbury.
-
-Il Bureau of Air Commerce reclutò i colonisti tra gli studenti della Kamehameha School for Boys alle Hawaii, richiedendo “essere adulti, saper pescare nativamente, nuotare eccellentemente, maneggiare una barca, essere disciplinati, amichevoli e non legati”. La paga era di tre dollari al giorno, ma l’avventura segreta era l’attrattiva principale. Il 20 marzo 1935 la prima spedizione partì da Honolulu a bordo del cutter della Guardia Costiera Itasca ; a bordo i ragazzi furono trattati come “cittadini di seconda classe”, relegati a compiti di pulizia.
-
-All’arrivo su Jarvis, George Nuuanu West descrisse l’isola come “un pezzo di sabbia bianca, nauseante, senza ombra, con un sole quasi insopportabile”. Nonostante le condizioni estreme, i colonisti costruirono campi, cabine, una pista rudimentare e piantettero cocco, ravanelli e altre colture. James Christian Kamakaiwi, laureato della Kamehameha, rimase più a lungo, documentando la raccolta di campioni marini per il Bishop Museum (9 dicembre 1935) e osservando “quattro terni bianchi e immacolati” (1 agosto 1936). Descrisse anche i numerosi ratti e le interazioni con squali “vigorosi quando affamati”. Nei momenti liberi praticavano sport, suonavano la radio, scrivevano poesie sui tramonti e, su Jarvis, esploravano il relitto dell’Amaranth del 1913, ricavandone tavole da surf. Questa vita isolata, tra lavoro, avventure subacquee e dure condizioni, costituisce il contesto che portò i quattro uomini di Howland a fronteggiare l’attacco giapponese del dicembre 1941.
-
-Nel XIX secolo, Howland, Baker, Jarvis e altri atolli del Pacifico avevano suscitato l’interesse di imprenditori americani del settore dei fertilizzanti. Le colonie di uccelli marini fornivano guano ricco di azoto, fosforo e potassio; il Guano Islands Act del 1856 consentiva agli Stati Uniti di rivendicare qualsiasi isola disabitata colma di guano, a patto che il materiale fosse venduto a agricoltori americani. Navi mercantili si recarono sulle isole e allestirono campi, ma la scoperta di depositi più vicini e l’esaurimento del guano portarono rapidamente al crollo del boom.
-
-Quando il tempo era sereno, i coloni potevano rilassarsi. West descriveva le serate a Jarvis: “We have been happy as well as troubled… we sat up and played cards until midnight… That was our nightlife.” Kamakaiwi trascorse quasi tutto il 1935 su Howland, divenendo de facto leader, e nel 1936‑1937 inviò corrispondenze che mescolavano faccende domestiche a messaggi a Honolulu, senza esprimere timori per la propria sicurezza. Scrisse al preside della Kamehameha School, Homer F. Barnes, chiedendo di depositare il suo stipendio in un conto di risparmio e salutando: “We are in good health and hope the same of you and the Kamehameha faculty and students.”
-
-Barnes, orgoglioso del legame con il progetto coloniale di Roosevelt ma consapevole dei pericoli, doveva bilanciare potere, razza e dinamiche coloniali. Un capitano dell’esercito statunitense lodò i giovani hawaiani: “The duties performed by these men are severe… they measure up to the standard of selection insisted upon [West Point].”
-
-Nell’estate del 1937 i ragazzi prepararono l’arrivo di Amelia Earhart e del navigatore Fred Noonan. Kamakaiwi descrisse l’attesa: “listened to radio updates… [E]veryone seemed tense… hopes were raised several times but no Amelia.” Quando si rese conto che Earhart era “believed down”, il suo cuore “stopped beating”. La tragedia evidenziò un’ineguaglianza: per Earhart furono attivati navi e risorse, mentre pochi mesi dopo il colonista Carl Kahalewai morì di appendicite durante il viaggio di ritorno da Jarvis, nonostante l’invio di una nave con medico.
-
-Con l’avvicinarsi della guerra, le autorità hawaiane proposero di chiudere il programma coloniale, ma i vertici militari lo rifiutarono. Dopo l’attacco giapponese, Mattson e Bederman sopravvissero a ferite mortali, bombardamenti e isolamento. Costruirono trincee, raccoglievano acqua piovana e pescavano per sopravvivere. Il 31 gennaio una nave, la USS Helm, li trasse in salvo; i sopravvissuti furono descritti come “living like Robinson Crusoe”. Giunti a O‘ahu non ci fu alcuna cerimonia, ma le famiglie, convinte della loro morte, furono sopraffatte dalla gioia. Ai giovani fu ordinato di non parlare mai più dell’esperienza vissuta nell’Equatore del Pacifico.
-
-Nel periodo successivo alla guerra, i ragazzi del progetto furono invitati a “andare avanti”, trovare lavoro e riprendere le proprie vite. Negli anni e nei decenni successivi, molti di loro divennero agenti di polizia, sindaci e professori, e si autodefinirono Hui Panalā‘au , termine hawaiano che significa “società dei coloni”. Tra questi, George Nuuanu West fu giornalista di lungo corso per l’ Honolulu Star‑Bulletin ; Edwin H. Bryan Jr. si affermò come naturalista specializzato nella Polinesia; James Christian Kamakaiwi lavorò prima al Pearl Harbor Navy Yard e poi per la compagnia telefonica, morendo nel 1967 all’età di 53 anni.
-
-Misurato con la metrica imperiale del territorio acquisito, il progetto fu considerato un successo, aprendo la strada a pretese che avrebbero avuto importanti ripercussioni sia durante la guerra sia nel presente. Oggi gli atolli remoti e le acque circostanti sono giurisdizioni statunitensi, facenti parte delle United States Minor Outlying Islands . Inoltre, rientrano in un National Marine Sanctuary che copre un’area oceanica pari a circa un terzo della superficie continentale degli Stati Uniti.
-
-Ciò che le linee sulla mappa non riescono a trasmettere è la storia di quegli accampamenti isolati, dei ragazzi che vi vissero e dell’avventura che si trasformò in tragedia.
-
-• Il progetto coloniale del 1935‑1936 fu avviato per garantire la sovranità statunitense su atolli strategici del Pacifico, reclutando giovani hawaiani della Kamehameha School.
-
-• Le condizioni di vita sui piccoli atolli erano estreme: sole opprimente, mancanza di ombra, ratti, squali, ma i colonisti costruirono infrastrutture, coltivarono piante e praticarono attività ricreative.
-
-• L’attacco del 8 dicembre 1941 colpì Howland Island prima ancora che la notizia di Pearl Harbor raggiungesse il resto del mondo, lasciando quattro giovani isolati senza armi.
-
-• Il salvataggio e il silenzio imposto avvennero con la USS Helm il 31 gennaio 1942; ai sopravvissuti fu ordinato di non parlare più dell’esperienza.
-
-• L’eredità postbellica vide i membri dell’Hui Panalā‘au integrarsi nella società hawaiana come funzionari pubblici, giornalisti e scienziati, mentre le isole rimangono oggi parte di un vasto santuario marino statunitense.</description>
-      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Narratively | <strong>Ambito:</strong> <em>Narrativa</em></p>
-    <hr>
-    <p><a class="zoom" href="https://substack-post-media.s3.amazonaws.com/public/images/d1879fcc-f65c-4368-9f54-0aa6ff81b18a_8567x4819.jpeg"><img src="https://substack-post-media.s3.amazonaws.com/public/images/d1879fcc-f65c-4368-9f54-0aa6ff81b18a_8567x4819.jpeg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
-    <p>Il 8 dicembre 1941 quattro giovani si trovavano sulla spiaggia di Howland Island, impegnati nella pulizia di pesci da essiccare, quando sentirono un ronzio sconosciuto. Il 26‑enne Joe Keliʻihahanui avvistò nove bombardieri giapponesi in formazione; pochi istanti dopo l’isola fu colpita da una pioggia di bombe, mentre gli altri tre uomini – Richard “Dickey” Whaley, Elvin Kanaina Mattson e T. W. Bederman – cercavano riparo. Nessuno dei quattro possedeva armi; rimasero isolati ai margini del mondo, testimoni di un attacco che precedeva la notizia di Pearl Harbor.</p>  
-
-<p>Questi giovani, di età compresa tra 17 e 27 anni, erano parte di una storia di sfruttamento iniziata negli anni‑1930. Con l’avvento del trasporto aereo trans‑oceano, il Dipartimento del Commercio iniziò a cercare punti di rifornimento lungo la rotta per l’Australia. L’espansione giapponese rese le isole remote strategicamente importanti (Midway, Tarawa, Iwo Jima). Per legittimare il possesso, gli Stati Uniti dovettero stabilire una presenza abitata: nel 1935 fu lanciato un programma segreto, formalizzato dal presidente Roosevelt con l’Executive Order 7368 del maggio 1936, noto come <strong>American Equatorial Islands Colonization Project</strong>. Le isole Baker, Howland e Jarvis furono poste sotto il Dipartimento dell’Interno; due anni dopo lo stesso accadde per Canton ed Enderbury.</p>  
-
-<p>Il Bureau of Air Commerce reclutò i colonisti tra gli studenti della Kamehameha School for Boys alle Hawaii, richiedendo “essere adulti, saper pescare nativamente, nuotare eccellentemente, maneggiare una barca, essere disciplinati, amichevoli e non legati”. La paga era di tre dollari al giorno, ma l’avventura segreta era l’attrattiva principale. Il 20 marzo 1935 la prima spedizione partì da Honolulu a bordo del cutter della Guardia Costiera <em>Itasca</em>; a bordo i ragazzi furono trattati come “cittadini di seconda classe”, relegati a compiti di pulizia.</p>  
-
-<p>All’arrivo su Jarvis, George Nuuanu West descrisse l’isola come “un pezzo di sabbia bianca, nauseante, senza ombra, con un sole quasi insopportabile”. Nonostante le condizioni estreme, i colonisti costruirono campi, cabine, una pista rudimentare e piantettero cocco, ravanelli e altre colture. James Christian Kamakaiwi, laureato della Kamehameha, rimase più a lungo, documentando la raccolta di campioni marini per il Bishop Museum (9 dicembre 1935) e osservando “quattro terni bianchi e immacolati” (1 agosto 1936). Descrisse anche i numerosi ratti e le interazioni con squali “vigorosi quando affamati”. Nei momenti liberi praticavano sport, suonavano la radio, scrivevano poesie sui tramonti e, su Jarvis, esploravano il relitto dell’Amaranth del 1913, ricavandone tavole da surf. Questa vita isolata, tra lavoro, avventure subacquee e dure condizioni, costituisce il contesto che portò i quattro uomini di Howland a fronteggiare l’attacco giapponese del dicembre 1941.</p>  
-
-<p>Nel XIX secolo, Howland, Baker, Jarvis e altri atolli del Pacifico avevano suscitato l’interesse di imprenditori americani del settore dei fertilizzanti. Le colonie di uccelli marini fornivano guano ricco di azoto, fosforo e potassio; il <em>Guano Islands Act</em> del 1856 consentiva agli Stati Uniti di rivendicare qualsiasi isola disabitata colma di guano, a patto che il materiale fosse venduto a agricoltori americani. Navi mercantili si recarono sulle isole e allestirono campi, ma la scoperta di depositi più vicini e l’esaurimento del guano portarono rapidamente al crollo del boom.</p>  
-
-<p>Quando il tempo era sereno, i coloni potevano rilassarsi. West descriveva le serate a Jarvis: “We have been happy as well as troubled… we sat up and played cards until midnight… That was our nightlife.” Kamakaiwi trascorse quasi tutto il 1935 su Howland, divenendo de facto leader, e nel 1936‑1937 inviò corrispondenze che mescolavano faccende domestiche a messaggi a Honolulu, senza esprimere timori per la propria sicurezza. Scrisse al preside della Kamehameha School, Homer F. Barnes, chiedendo di depositare il suo stipendio in un conto di risparmio e salutando: “We are in good health and hope the same of you and the Kamehameha faculty and students.”</p>  
-
-<p>Barnes, orgoglioso del legame con il progetto coloniale di Roosevelt ma consapevole dei pericoli, doveva bilanciare potere, razza e dinamiche coloniali. Un capitano dell’esercito statunitense lodò i giovani hawaiani: “The duties performed by these men are severe… they measure up to the standard of selection insisted upon [West Point].”</p>  
-
-<p>Nell’estate del 1937 i ragazzi prepararono l’arrivo di Amelia Earhart e del navigatore Fred Noonan. Kamakaiwi descrisse l’attesa: “listened to radio updates… [E]veryone seemed tense… hopes were raised several times but no Amelia.” Quando si rese conto che Earhart era “believed down”, il suo cuore “stopped beating”. La tragedia evidenziò un’ineguaglianza: per Earhart furono attivati navi e risorse, mentre pochi mesi dopo il colonista Carl Kahalewai morì di appendicite durante il viaggio di ritorno da Jarvis, nonostante l’invio di una nave con medico.</p>  
-
-<p>Con l’avvicinarsi della guerra, le autorità hawaiane proposero di chiudere il programma coloniale, ma i vertici militari lo rifiutarono. Dopo l’attacco giapponese, Mattson e Bederman sopravvissero a ferite mortali, bombardamenti e isolamento. Costruirono trincee, raccoglievano acqua piovana e pescavano per sopravvivere. Il 31 gennaio una nave, la USS Helm, li trasse in salvo; i sopravvissuti furono descritti come “living like Robinson Crusoe”. Giunti a O‘ahu non ci fu alcuna cerimonia, ma le famiglie, convinte della loro morte, furono sopraffatte dalla gioia. Ai giovani fu ordinato di non parlare mai più dell’esperienza vissuta nell’Equatore del Pacifico.</p>  
-
-<p>Nel periodo successivo alla guerra, i ragazzi del progetto furono invitati a “andare avanti”, trovare lavoro e riprendere le proprie vite. Negli anni e nei decenni successivi, molti di loro divennero agenti di polizia, sindaci e professori, e si autodefinirono <strong>Hui Panalā‘au</strong>, termine hawaiano che significa “società dei coloni”. Tra questi, George Nuuanu West fu giornalista di lungo corso per l’<em>Honolulu Star‑Bulletin</em>; Edwin H. Bryan Jr. si affermò come naturalista specializzato nella Polinesia; James Christian Kamakaiwi lavorò prima al Pearl Harbor Navy Yard e poi per la compagnia telefonica, morendo nel 1967 all’età di 53 anni.</p>  
-
-<p>Misurato con la metrica imperiale del territorio acquisito, il progetto fu considerato un successo, aprendo la strada a pretese che avrebbero avuto importanti ripercussioni sia durante la guerra sia nel presente. Oggi gli atolli remoti e le acque circostanti sono giurisdizioni statunitensi, facenti parte delle <strong>United States Minor Outlying Islands</strong>. Inoltre, rientrano in un <strong>National Marine Sanctuary</strong> che copre un’area oceanica pari a circa un terzo della superficie continentale degli Stati Uniti.</p>  
-
-<p>Ciò che le linee sulla mappa non riescono a trasmettere è la storia di quegli accampamenti isolati, dei ragazzi che vi vissero e dell’avventura che si trasformò in tragedia.</p>  
-
-<ol>
-<li><strong>Il progetto coloniale del 1935‑1936</strong> fu avviato per garantire la sovranità statunitense su atolli strategici del Pacifico, reclutando giovani hawaiani della Kamehameha School.</li>
-<li><strong>Le condizioni di vita</strong> sui piccoli atolli erano estreme: sole opprimente, mancanza di ombra, ratti, squali, ma i colonisti costruirono infrastrutture, coltivarono piante e praticarono attività ricreative.</li>
-<li><strong>L’attacco del 8 dicembre 1941</strong> colpì Howland Island prima ancora che la notizia di Pearl Harbor raggiungesse il resto del mondo, lasciando quattro giovani isolati senza armi.</li>
-<li><strong>Il salvataggio e il silenzio imposto</strong> avvennero con la USS Helm il 31 gennaio 1942; ai sopravvissuti fu ordinato di non parlare più dell’esperienza.</li>
-<li><strong>L’eredità postbellica</strong> vide i membri dell’Hui Panalā‘au integrarsi nella società hawaiana come funzionari pubblici, giornalisti e scienziati, mentre le isole rimangono oggi parte di un vasto santuario marino statunitense.</li>
-</ol>
-    <p><a class="zoom" href="https://substack-post-media.s3.amazonaws.com/public/images/24a4ad3e-eed3-478a-93de-b91694a4dbd1_1800x1383.jpeg"><img src="https://substack-post-media.s3.amazonaws.com/public/images/24a4ad3e-eed3-478a-93de-b91694a4dbd1_1800x1383.jpeg" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://substack-post-media.s3.amazonaws.com/public/images/ee94269b-9d1b-43ae-99b2-043ef380df79_2500x1940.jpeg"><img src="https://substack-post-media.s3.amazonaws.com/public/images/ee94269b-9d1b-43ae-99b2-043ef380df79_2500x1940.jpeg" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://substack-post-media.s3.amazonaws.com/public/images/1dff9aac-ad99-4c05-9f47-7a7ade50384c_1498x1208.webp"><img src="https://substack-post-media.s3.amazonaws.com/public/images/1dff9aac-ad99-4c05-9f47-7a7ade50384c_1498x1208.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
-    <hr>
-    <p><a href="https://www.narratively.com/p/the-lost-boys">Leggi originale su Narratively &rarr;</a></p></div>]]></content:encoded>
-      <guid isPermaLink="false">v18_https://www.narratively.com/p/the-lost-boys</guid>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/d1879fcc-f65c-4368-9f54-0aa6ff81b18a_8567x4819.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 08 Dec 2026 23:21:41 +0000</pubDate>
-      <media:group>
-        <media:content url="https://substack-post-media.s3.amazonaws.com/public/images/d1879fcc-f65c-4368-9f54-0aa6ff81b18a_8567x4819.jpeg" type="image/jpeg" medium="image"/>
-        <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/d1879fcc-f65c-4368-9f54-0aa6ff81b18a_8567x4819.jpeg"/>
-      </media:group>
-    </item>
-    <item>
       <title>IrpiMedia (Inchieste): Raccolto tossico: le conseguenze dei pesticidi sulla salute delle braccianti</title>
       <link>https://lorenzoromani367.github.io/NewsFeed/articoli/df02ab1861c13077.html</link>
       <description>Il racconto si apre nella cucina di una casupola tra le serre di Moguer, Huelva, dove cinque braccianti marocchine condividono un tè alla menta dopo un turno di raccolta di fragole. Heba, 44 anni, madre di cinque figli, descrive un episodio di avvelenamento: mentre un operatore in mascherina spruzzava pesticidi accanto a lei, ha avvertito soffocamento, difficoltà respiratorie per quasi un’ora e, infine, perdita di coscienza. Le colleghe confermano sintomi analoghi, tra cui prurito persistente e arrossamenti cutanei, non alleviati nemmeno dalla doccia.
@@ -1977,71 +1828,6 @@ Le immagini sono fornite dagli artisti e dal Women in Photography Project della 
       </media:group>
     </item>
     <item>
-      <title>The Italian Review: ANNIBALE E LA POLITICA GENERATIVA</title>
-      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/36aea088ab989469.html</link>
-      <description>Politica generativa è il concetto coniato da Guglielmo Minervini: una politica che non consuma ma produce energia sociale, restituisce potere e misura il proprio successo dal numero di persone capaci di agire autonomamente.
-
-Annibale D’Elia è stato il “corpo vivo” di questa idea. È morto il 20 ottobre a 56 anni in un incidente in moto, poco dopo essere tornato in Puglia per dirigere il dipartimento regionale Cultura, Istruzione, Turismo e Diritti civili.
-
-Negli anni ’90 aveva fondato una cooperativa per l’orientamento giovanile, imparando che il talento è già presente nei territori e che il compito del governo è riconoscerlo, liberarlo e dargli spazio.
-
-Con il progetto Bollenti Spiriti ha trasformato le “politiche giovanili” in politiche con i giovani : Principi Attivi ha affidato risorse pubbliche a ventenni, mentre i Laboratori Urbani hanno convertito edifici abbandonati in centri di musica, formazione, impresa e comunità. L’obiettivo non era erogare servizi, ma generare protagonisti.
-
-Il suo metodo di cura prevedeva selezione rigorosa, accompagnamento paziente, creazione di reti e protezione dei dettagli, per poi fare un passo indietro e lasciare che le iniziative continuassero da sole.
-
-Annibale ha portato queste pratiche al livello nazionale, a Milano e in altri contesti, dimostrando che l’innovazione vive anche nei quartieri, nei negozi di vicinato e negli spazi di incontro quotidiano. I partecipanti a Bollenti Spiriti sono oggi imprenditori, operatori culturali, amministratori e artisti.
-
-Prima della sua morte stava preparando una nuova strategia culturale basata su territori, crescita degli operatori e formazione, collaborando con il Comune di Bari sul futuro del Teatro Margherita e dell’ex Caserma Rossani.
-
-L’autore conclude che il “dolore generativo” di Annibale non è nostalgia, ma un impegno a far continuare il suo lavoro: moltiplicare i programmi efficaci, difenderli dai cicli elettorali e mantenere la Regione come laboratorio.
-
-• La politica generativa produce energia sociale e restituisce potere, misurandosi con l’autonomia dei cittadini.
-
-• Annibale D’Elia ha incarnato questo modello attraverso progetti che hanno dato potere decisionale ai giovani e riqualificato spazi pubblici abbandonati.
-
-• Il suo approccio di cura combina selezione rigorosa, accompagnamento paziente e rete di supporto, per poi lasciar crescere le iniziative in modo autonomo.
-
-• I risultati includono la nascita di imprenditori, operatori culturali e amministratori, dimostrando la sostenibilità del modello.
-
-• Il futuro della politica generativa richiede la difesa dei programmi funzionanti e la trasformazione della Regione in un vero laboratorio di innovazione.</description>
-      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> The Italian Review | <strong>Ambito:</strong> <em>Critica</em></p>
-    <hr>
-    <p><a class="zoom" href="https://www.theitalianreview.com/wp-content/uploads/2026/12/117_VENDOLA_Cover-2.png"><img src="https://www.theitalianreview.com/wp-content/uploads/2026/12/117_VENDOLA_Cover-2.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
-    <p><strong>Politica generativa</strong> è il concetto coniato da Guglielmo Minervini: una politica che non consuma ma produce energia sociale, restituisce potere e misura il proprio successo dal numero di persone capaci di agire autonomamente.</p>
-
-<p>Annibale D’Elia è stato il “corpo vivo” di questa idea. È morto il 20 ottobre a 56 anni in un incidente in moto, poco dopo essere tornato in Puglia per dirigere il dipartimento regionale Cultura, Istruzione, Turismo e Diritti civili.</p>
-
-<p>Negli anni ’90 aveva fondato una cooperativa per l’orientamento giovanile, imparando che il talento è già presente nei territori e che il compito del governo è riconoscerlo, liberarlo e dargli spazio.</p>
-
-<p>Con il progetto <em>Bollenti Spiriti</em> ha trasformato le “politiche giovanili” in <em>politiche con i giovani</em>: <strong>Principi Attivi</strong> ha affidato risorse pubbliche a ventenni, mentre i <strong>Laboratori Urbani</strong> hanno convertito edifici abbandonati in centri di musica, formazione, impresa e comunità. L’obiettivo non era erogare servizi, ma generare protagonisti.</p>
-
-<p>Il suo metodo di <strong>cura</strong> prevedeva selezione rigorosa, accompagnamento paziente, creazione di reti e protezione dei dettagli, per poi fare un passo indietro e lasciare che le iniziative continuassero da sole.</p>
-
-<p>Annibale ha portato queste pratiche al livello nazionale, a Milano e in altri contesti, dimostrando che l’innovazione vive anche nei quartieri, nei negozi di vicinato e negli spazi di incontro quotidiano. I partecipanti a Bollenti Spiriti sono oggi imprenditori, operatori culturali, amministratori e artisti.</p>
-
-<p>Prima della sua morte stava preparando una nuova strategia culturale basata su territori, crescita degli operatori e formazione, collaborando con il Comune di Bari sul futuro del Teatro Margherita e dell’ex Caserma Rossani.</p>
-
-<p>L’autore conclude che il “dolore generativo” di Annibale non è nostalgia, ma un impegno a far continuare il suo lavoro: moltiplicare i programmi efficaci, difenderli dai cicli elettorali e mantenere la Regione come laboratorio.</p>
-
-<ol>
-<li>La politica generativa produce energia sociale e restituisce potere, misurandosi con l’autonomia dei cittadini.</li>
-<li>Annibale D’Elia ha incarnato questo modello attraverso progetti che hanno dato potere decisionale ai giovani e riqualificato spazi pubblici abbandonati.</li>
-<li>Il suo approccio di cura combina selezione rigorosa, accompagnamento paziente e rete di supporto, per poi lasciar crescere le iniziative in modo autonomo.</li>
-<li>I risultati includono la nascita di imprenditori, operatori culturali e amministratori, dimostrando la sostenibilità del modello.</li>
-<li>Il futuro della politica generativa richiede la difesa dei programmi funzionanti e la trasformazione della Regione in un vero laboratorio di innovazione.</li>
-</ol>
-    
-    <hr>
-    <p><a href="https://www.theitalianreview.com/annibale-e-la-politica-rigenerativa/">Leggi originale su The Italian Review &rarr;</a></p></div>]]></content:encoded>
-      <guid isPermaLink="false">v18_https://www.theitalianreview.com/annibale-e-la-politica-rigenerativa/</guid>
-      <enclosure url="https://www.theitalianreview.com/wp-content/uploads/2026/12/117_VENDOLA_Cover-2.png" length="0" type="image/png"/>
-      <pubDate>Fri, 11 Dec 2026 10:03:36 +0000</pubDate>
-      <media:group>
-        <media:content url="https://www.theitalianreview.com/wp-content/uploads/2026/12/117_VENDOLA_Cover-2.png" type="image/png" medium="image"/>
-        <media:thumbnail url="https://www.theitalianreview.com/wp-content/uploads/2026/12/117_VENDOLA_Cover-2.png"/>
-      </media:group>
-    </item>
-    <item>
       <title>Narratively: Puoi Avere la Sindrome del Nido Vuoto Se Non Hai Mai Avuto un Nido Completo?</title>
       <link>https://lorenzoromani367.github.io/NewsFeed/articoli/4fac37bf274e165e.html</link>
       <description>Susan Shapiro descrive la sua esperienza di “sindrome del nido vuoto” pur non avendo mai avuto una famiglia propria. Dopo anni di tentativi infruttuosi – il marito Charlie, portatore di una mutazione di Tay‑Sachs, rifiutava fertilizzazione in vitro, donazione di spermatozoi, uova di donatore, surrogati, adozione o affidamento – la coppia accetta di non avere più speranze di genitorialità.
@@ -2249,136 +2035,6 @@ Viene inoltre riportata una breve presentazione della Casa Editrice Leo S. Olsch
       <media:group>
         <media:content url="https://lorenzoromani367.github.io/NewsFeed/articoli/img/4a0a9e43822db032.jpg" type="image/jpeg" medium="image"/>
         <media:thumbnail url="https://lorenzoromani367.github.io/NewsFeed/articoli/img/4a0a9e43822db032.jpg"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Aeon: Liberalismo assoluto</title>
-      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/aa2746fcfbceb25a.html</link>
-      <description>Harvey Neptune , professore associato di storia alla Temple University, richiama l’attenzione su un’opera poco letta ma fondamentale: The Liberal Tradition in America: An Interpretation of American Political Thought Since the Revolution (1955) di Louis Hartz . Hartz, storico di Harvard di origine ebraica russa, denuncia un attaccamento irrazionale al capitalismo liberale, ormai “nazionalizzato” nella Repubblica nordamericana, che ha generato una politica disfunzionale. Il “democratic capitalism” dominante, secondo l’autore, demonizza il socialismo e si manifesta nella “red scare”. Scrivendo nei primi anni della Guerra Fredda, Hartz avverte che tale intolleranza rende gli Stati Uniti incapaci di affrontare la “guerra delle idee” globale e vulnerabili a una forma di “fascismo nativo” che nega il dissenso. Nonostante il pessimismo, Hartz auspica una nuova coscienza nazionale e un pensiero sociale più ampio, necessari per evitare la catastrofe.
-
-Il libro è stato frainteso fin dal suo lancio. La maggior parte dei recensori ha trasformato la critica di Hartz alla hegemonia del liberalismo e all’assenza di coscienza di classe in un elogio dell’eccezionalismo americano, associandola ai “consensus historians” del dopoguerra. Solo nel 1977 il premio Benjamin E. Lippincott lo riconobbe, precisando che non celebrava né lusingava la tradizione politica statunitense. Commentatori recenti – Daniel Bessner, Steven Hahn, Jefferson Cowie – hanno ulteriormente distorto l’opera, definendola “liberalismo della Guerra Fredda” o “perniciosa”.
-
-Hartz, influenzato da Tocqueville e Marx, sostiene che la mancanza di conflitto ideologico in America, dovuta alla quasi totale assunzione di Locke (definita “Lockianism”), ha impedito lo sviluppo di una coscienza di classe. Al contrario dell’Europa, dove il liberalismo nasce da lotte ideologiche, negli Stati Uniti è percepito come evidente per natura. Il capitalismo elitario del tardo XIX secolo ha sfruttato questa devozione lockiana, trasformandola in mito nazionale, simbolizzato dal romanzo di Horatio Alger, dove “Americanism” equivale all’etica del “hustling”. Tale mito ha imprigionato la maggioranza nella “fascino” del sogno americano, mentre ogni tentativo di rottura, soprattutto tramite il socialismo, ha scatenato panico morale e “red scare”, culminando nelle persecuzioni di A. Mitchell Palmer.
-
-Nel secondo segmento del libro, Hartz interpreta la storia dell’indipendenza americana come un percorso in cui i protagonisti patriottici non distrussero nulla di cui fossero legati, nemmeno i popoli indigeni. Sostiene che la Rivoluzione non generò una coscienza proletaria e che il “sogno socialista” fu annientato alle sue radici borghesi. La ribellione di Shays (1787) rappresenta per Hartz il limite estremo del radicalismo americano: un “liberale populista” disinteressato a una rivoluzione di classe. Pur riconoscendo conflitti politici tra il “capitalist Whiggery di Hamilton” e la “tradizione democratica di Jackson”, Hartz li riduce a skirmishes ideologiche superficiali, mascherate dagli storici progressisti come Arthur Schlesinger. Il punto centrale è l’accordo non dichiarato tra “conservatori” e “radicali” attorno al “capitalismo democratico”, riassunto nella sua frase: “La politica americana era un romance in cui il litigio precedeva il bacio”.
-
-Hartz analizza il fallimento dei Whig e dei Democratici del primo XIX secolo nel coniugare le loro posizioni: i Whig, ciechi al fatto che tutti gli americani fossero “mordicchiati dall’etica capitalista”, temevano una “mob” che in realtà condivideva le loro paure liberali; i Democratici, un’ampia coalizione di aristocratici, agricoltori e operai, mancavano di coscienza di classe, risultando un “Ercole con il cervello di Amleto”. Questa debolezza li rese un “pushover” per i Whig, che riconobbero presto l’universalità del desiderio capitalista.
-
-Durante la Guerra Civile, Hartz osserva l’incapacità degli intellettuali del Sud (George Fitzhugh, John Calhoun, Henry Hughes) di sfuggire a Locke, producendo una “Illuminismo reazionario” priva di logica e permeata di razzismo. Il loro tentativo di conciliare schiavitù e capitalismo è definito da Hartz come “una teoria di razze separate” necessaria per mantenere la democrazia bianca, una forma di “Herrenvolk democracy”.
-
-L’età del Gilded Age segna, secondo Hartz, la conquista delle masse da parte dell’élite capitalista (ex‑Whig) mediante una politica culturale nazionalista centrata sul “capitalismo democratico”. I grandi capitalisti alimentarono i sogni imprenditoriali popolari, trasformando le condizioni di successo in ideologia consapevole, come aveva già notato Tocqueville. Tuttavia, questa nazionalità americana aveva due facce: una che celebrava l’imprenditore individuale (esemplificata dalla narrativa di Horatio Alger) e una oppressiva, che demonizzava il socialismo come “eresia nazionale” e legittimava la repressione anticomunista (es. l’attività dell’avvocato generale Palmer).
-
-Hart​z conclude che né i Progressisti né i socialisti riuscirono a sfidare questo dualismo; i primi rimasero intrappolati nella mitologia algeriana, mentre i secondi furono relegati al “wilderness” da una intolleranza ideologica che li rese meno influenti di un francobollo rispetto a un ritratto a grandezza naturale. Il risultato è un liberalismo assoluto che, nonostante la Grande Depressione, rimaneva radicato nella paura irrazionale del socialismo, rendendo urgente la sua demolizione per fronteggiare il comunismo sovietico.
-
-Riguardo al New Deal, Hartz sostiene che le apparenti innovazioni fossero più improvvisazioni pragmatiche che revisioni di principio. Franklin Roosevelt non formulò la sua politica in termini “anticapitalisti” né introdusse il linguaggio della coscienza di classe; il New Deal fu, a detta di Hartz, “esperimenti audaci e persistenti”. Alcune “non‑liberali innovazioni” di Roosevelt, come il “rugged individualism of the American farmer who is supported on all sides by the state”, contraddicevano la fede nazionalista in Locke. I New Dealers poterono mantenere tali politiche perché la sinistra offriva poco contrasto efficace; la destra reagì con una critica nazionalista che Hartz definì “native fascism”. Egli cita il “nationalist thunder” di legislatori quali William Randolph Hearst e Martin Dies, osservando che negli Stati Uniti il fascismo non si presentava come contrapposizione di classe (come in Europa) ma “in nome del nazionalismo”.
-
-Nel contesto della Guerra Fredda, Hartz avverte che l’ideologia dell’“Americanism” alimenta una “irrational anticommunist frenzy”, una cecità nazionale che impedisce ai cittadini di comprendere il mondo esterno, soprattutto le società socialiste. Il nazionalismo interno genera l’abitudine di “identifying the alien with the unintelligible” e l’“hysteria” derivante “the anxiety that unintelligible things produce”. Tale dinamica spiega la “red‑scare mentality” che “closes down on dissent” e mina la democrazia, già evidente nella prima Red Scare e nel “Deportations Delirium” che perseguitò dissidenti come Randolph Bourne ed Emma Goldman. Hartz conclude che gli Stati Uniti non possono più permettersi questo “antiradical fetishism” e invita a una risposta più riflessiva: sfruttare la Guerra Fredda per aprire la mente e dialogare con il pensiero globale, raggiungendo “a new level of consciousness … in which an understanding of self and an understanding of others go hand in hand”.
-
-Il suo seguito, The Founding of New Societies (1964), espande l’analisi comparativa a “fragments” – società post‑coloniali dalla Australia all’Africa – evidenziando la loro immobilità sotto il “European ideological complex”. Hartz propone una politica cosmopolita emancipatoria, invitando i giovani di queste “fragment societies” a rifiutare il nazionalismo tradizionale e a riconoscere il “fragment” come tale, promuovendo una politica anti‑imperialista e rifiutando l’affermazione che “Americanism” sia l’emozione istintiva di tutta l’umanità. Hartz morì il 20 gennaio 1986 a Istanbul, dopo anni di esilio intellettuale e problemi di salute mentale, lasciando un’eredità di critica alle limitazioni ideologiche imposte dall’espansione imperiale europea.
-
-• Hartz denuncia il “democratic capitalism” americano come mito lockiano che soffoca ogni coscienza di classe.
-
-• Il liberalismo assoluto si manifesta nella “red scare” e in una forma di fascismo nativo basata sul nazionalismo.
-
-• Le lotte politiche del XIX sec. (Whig vs. Democratici, Guerra Civile) sono ridotte a conflitti superficiali attorno al capitale democratico.
-
-• Il New Deal è interpretato come una serie di esperimenti pragmatici, non una rottura ideologica, e suscita una reazione fascista‑nazionalista.
-
-• Hartz propone una politica cosmopolita anti‑imperialista per le “fragment societies”, invitando a superare l’Americanism e a costruire una nuova coscienza globale.</description>
-      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Aeon | <strong>Ambito:</strong> <em>Saggi</em></p>
-    <hr>
-    <p><a class="zoom" href="https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&amp;quality=75&amp;format=jpeg"><img src="https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&amp;quality=75&amp;format=jpeg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
-    <p><strong>Harvey Neptune</strong>, professore associato di storia alla Temple University, richiama l’attenzione su un’opera poco letta ma fondamentale: <em>The Liberal Tradition in America: An Interpretation of American Political Thought Since the Revolution</em> (1955) di <strong>Louis Hartz</strong>. Hartz, storico di Harvard di origine ebraica russa, denuncia un attaccamento irrazionale al capitalismo liberale, ormai “nazionalizzato” nella Repubblica nordamericana, che ha generato una politica disfunzionale. Il “democratic capitalism” dominante, secondo l’autore, demonizza il socialismo e si manifesta nella “red scare”. Scrivendo nei primi anni della Guerra Fredda, Hartz avverte che tale intolleranza rende gli Stati Uniti incapaci di affrontare la “guerra delle idee” globale e vulnerabili a una forma di “fascismo nativo” che nega il dissenso. Nonostante il pessimismo, Hartz auspica una nuova coscienza nazionale e un pensiero sociale più ampio, necessari per evitare la catastrofe.</p>  
-
-<p>Il libro è stato frainteso fin dal suo lancio. La maggior parte dei recensori ha trasformato la critica di Hartz alla hegemonia del liberalismo e all’assenza di coscienza di classe in un elogio dell’eccezionalismo americano, associandola ai “consensus historians” del dopoguerra. Solo nel 1977 il premio Benjamin E. Lippincott lo riconobbe, precisando che non celebrava né lusingava la tradizione politica statunitense. Commentatori recenti – Daniel Bessner, Steven Hahn, Jefferson Cowie – hanno ulteriormente distorto l’opera, definendola “liberalismo della Guerra Fredda” o “perniciosa”.</p>  
-
-<p>Hartz, influenzato da Tocqueville e Marx, sostiene che la mancanza di conflitto ideologico in America, dovuta alla quasi totale assunzione di Locke (definita “Lockianism”), ha impedito lo sviluppo di una coscienza di classe. Al contrario dell’Europa, dove il liberalismo nasce da lotte ideologiche, negli Stati Uniti è percepito come evidente per natura. Il capitalismo elitario del tardo XIX secolo ha sfruttato questa devozione lockiana, trasformandola in mito nazionale, simbolizzato dal romanzo di Horatio Alger, dove “Americanism” equivale all’etica del “hustling”. Tale mito ha imprigionato la maggioranza nella “fascino” del sogno americano, mentre ogni tentativo di rottura, soprattutto tramite il socialismo, ha scatenato panico morale e “red scare”, culminando nelle persecuzioni di A. Mitchell Palmer.</p>  
-
-<p>Nel secondo segmento del libro, Hartz interpreta la storia dell’indipendenza americana come un percorso in cui i protagonisti patriottici non distrussero nulla di cui fossero legati, nemmeno i popoli indigeni. Sostiene che la Rivoluzione non generò una coscienza proletaria e che il “sogno socialista” fu annientato alle sue radici borghesi. La ribellione di Shays (1787) rappresenta per Hartz il limite estremo del radicalismo americano: un “liberale populista” disinteressato a una rivoluzione di classe. Pur riconoscendo conflitti politici tra il “capitalist Whiggery di Hamilton” e la “tradizione democratica di Jackson”, Hartz li riduce a skirmishes ideologiche superficiali, mascherate dagli storici progressisti come Arthur Schlesinger. Il punto centrale è l’accordo non dichiarato tra “conservatori” e “radicali” attorno al “capitalismo democratico”, riassunto nella sua frase: “La politica americana era un romance in cui il litigio precedeva il bacio”.</p>  
-
-<p>Hartz analizza il fallimento dei Whig e dei Democratici del primo XIX secolo nel coniugare le loro posizioni: i Whig, ciechi al fatto che tutti gli americani fossero “mordicchiati dall’etica capitalista”, temevano una “mob” che in realtà condivideva le loro paure liberali; i Democratici, un’ampia coalizione di aristocratici, agricoltori e operai, mancavano di coscienza di classe, risultando un “Ercole con il cervello di Amleto”. Questa debolezza li rese un “pushover” per i Whig, che riconobbero presto l’universalità del desiderio capitalista.</p>  
-
-<p>Durante la Guerra Civile, Hartz osserva l’incapacità degli intellettuali del Sud (George Fitzhugh, John Calhoun, Henry Hughes) di sfuggire a Locke, producendo una “Illuminismo reazionario” priva di logica e permeata di razzismo. Il loro tentativo di conciliare schiavitù e capitalismo è definito da Hartz come “una teoria di razze separate” necessaria per mantenere la democrazia bianca, una forma di “Herrenvolk democracy”.</p>  
-
-<p>L’età del Gilded Age segna, secondo Hartz, la conquista delle masse da parte dell’élite capitalista (ex‑Whig) mediante una politica culturale nazionalista centrata sul “capitalismo democratico”. I grandi capitalisti alimentarono i sogni imprenditoriali popolari, trasformando le condizioni di successo in ideologia consapevole, come aveva già notato Tocqueville. Tuttavia, questa nazionalità americana aveva due facce: una che celebrava l’imprenditore individuale (esemplificata dalla narrativa di Horatio Alger) e una oppressiva, che demonizzava il socialismo come “eresia nazionale” e legittimava la repressione anticomunista (es. l’attività dell’avvocato generale Palmer).</p>  
-
-<p>Hart​z conclude che né i Progressisti né i socialisti riuscirono a sfidare questo dualismo; i primi rimasero intrappolati nella mitologia algeriana, mentre i secondi furono relegati al “wilderness” da una intolleranza ideologica che li rese meno influenti di un francobollo rispetto a un ritratto a grandezza naturale. Il risultato è un liberalismo assoluto che, nonostante la Grande Depressione, rimaneva radicato nella paura irrazionale del socialismo, rendendo urgente la sua demolizione per fronteggiare il comunismo sovietico.</p>  
-
-<p>Riguardo al New Deal, Hartz sostiene che le apparenti innovazioni fossero più improvvisazioni pragmatiche che revisioni di principio. Franklin Roosevelt non formulò la sua politica in termini “anticapitalisti” né introdusse il linguaggio della coscienza di classe; il New Deal fu, a detta di Hartz, “esperimenti audaci e persistenti”. Alcune “non‑liberali innovazioni” di Roosevelt, come il “rugged individualism of the American farmer who is supported on all sides by the state”, contraddicevano la fede nazionalista in Locke. I New Dealers poterono mantenere tali politiche perché la sinistra offriva poco contrasto efficace; la destra reagì con una critica nazionalista che Hartz definì “native fascism”. Egli cita il “nationalist thunder” di legislatori quali William Randolph Hearst e Martin Dies, osservando che negli Stati Uniti il fascismo non si presentava come contrapposizione di classe (come in Europa) ma “in nome del nazionalismo”.</p>  
-
-<p>Nel contesto della Guerra Fredda, Hartz avverte che l’ideologia dell’“Americanism” alimenta una “irrational anticommunist frenzy”, una cecità nazionale che impedisce ai cittadini di comprendere il mondo esterno, soprattutto le società socialiste. Il nazionalismo interno genera l’abitudine di “identifying the alien with the unintelligible” e l’“hysteria” derivante “the anxiety that unintelligible things produce”. Tale dinamica spiega la “red‑scare mentality” che “closes down on dissent” e mina la democrazia, già evidente nella prima Red Scare e nel “Deportations Delirium” che perseguitò dissidenti come Randolph Bourne ed Emma Goldman. Hartz conclude che gli Stati Uniti non possono più permettersi questo “antiradical fetishism” e invita a una risposta più riflessiva: sfruttare la Guerra Fredda per aprire la mente e dialogare con il pensiero globale, raggiungendo “a new level of consciousness … in which an understanding of self and an understanding of others go hand in hand”.</p>  
-
-<p>Il suo seguito, <em>The Founding of New Societies</em> (1964), espande l’analisi comparativa a “fragments” – società post‑coloniali dalla Australia all’Africa – evidenziando la loro immobilità sotto il “European ideological complex”. Hartz propone una politica cosmopolita emancipatoria, invitando i giovani di queste “fragment societies” a rifiutare il nazionalismo tradizionale e a riconoscere il “fragment” come tale, promuovendo una politica anti‑imperialista e rifiutando l’affermazione che “Americanism” sia l’emozione istintiva di tutta l’umanità. Hartz morì il 20 gennaio 1986 a Istanbul, dopo anni di esilio intellettuale e problemi di salute mentale, lasciando un’eredità di critica alle limitazioni ideologiche imposte dall’espansione imperiale europea.</p>  
-
-<ol>
-<li>Hartz denuncia il “democratic capitalism” americano come mito lockiano che soffoca ogni coscienza di classe.</li>
-<li>Il liberalismo assoluto si manifesta nella “red scare” e in una forma di fascismo nativo basata sul nazionalismo.</li>
-<li>Le lotte politiche del XIX sec. (Whig vs. Democratici, Guerra Civile) sono ridotte a conflitti superficiali attorno al capitale democratico.</li>
-<li>Il New Deal è interpretato come una serie di esperimenti pragmatici, non una rottura ideologica, e suscita una reazione fascista‑nazionalista.</li>
-<li>Hartz propone una politica cosmopolita anti‑imperialista per le “fragment societies”, invitando a superare l’Americanism e a costruire una nuova coscienza globale.</li>
-</ol>
-    <p><a class="zoom" href="https://images.aeonmedia.co/user_image_upload/52f865c0-0a28-470f-ac7d-97a1f7b905f5/inset-book.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/user_image_upload/52f865c0-0a28-470f-ac7d-97a1f7b905f5/inset-book.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/user_image_upload/f69e8207-1670-44e2-b898-093b9ba07218/inset-whig-bank.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/user_image_upload/f69e8207-1670-44e2-b898-093b9ba07218/inset-whig-bank.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/images/11d87a34-e308-4210-9e19-136e1f48245b/2-sc142.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/images/11d87a34-e308-4210-9e19-136e1f48245b/2-sc142.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/images/c0baf326-68c6-4e8c-ab9a-75a1c22128e8/1-sc141.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/images/c0baf326-68c6-4e8c-ab9a-75a1c22128e8/1-sc141.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/user_image_upload/f8f19f04-c640-4e12-b76a-d560872be2c7/gettyimages-515928332.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/user_image_upload/f8f19f04-c640-4e12-b76a-d560872be2c7/gettyimages-515928332.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/user_image_upload/aaa218b9-a113-4d80-9e0d-ff39598724c4/inset-history_of_san_francisco_mural_the_waterfront_by_anton_refregier_at_rincon_annex_post_office_located_near_the_embarcadero_at_101_spear_street_san_francisco_california_lccn2013630294.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/user_image_upload/aaa218b9-a113-4d80-9e0d-ff39598724c4/inset-history_of_san_francisco_mural_the_waterfront_by_anton_refregier_at_rincon_annex_post_office_located_near_the_embarcadero_at_101_spear_street_san_francisco_california_lccn2013630294.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/images/e7965c4b-cb81-41e6-a398-fb57fc2356c6/essay-the-public-enemy-.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/images/e7965c4b-cb81-41e6-a398-fb57fc2356c6/essay-the-public-enemy-.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
-    <hr>
-    <p><a href="https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america">Leggi originale su Aeon &rarr;</a></p></div>]]></content:encoded>
-      <guid isPermaLink="false">v18_https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america</guid>
-      <enclosure url="https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&amp;quality=75&amp;format=jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 15 Dec 2026 04:51:49 +0000</pubDate>
-      <media:group>
-        <media:content url="https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&amp;quality=75&amp;format=jpeg" type="image/jpeg" medium="image"/>
-        <media:thumbnail url="https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&amp;quality=75&amp;format=jpeg"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Il Tascabile: Bismillah è la polizia</title>
-      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/4de1cf6fd9d39b0d.html</link>
-      <description>Il 17 e il 24 ottobre 2026 hanno segnato due giornate di forte tensione di piazza in Italia. Il 17 ottobre si è svolta una manifestazione contro il carovita, con le vetrine delle multinazionali spaccate; il 24 ottobre è arrivata la risposta popolare alla militarizzazione richiesta dal governo Meloni. I social hanno mostrato un cambiamento di tono, sostenendo che anche in Italia si può “fare bene”. Le immagini più diffuse mostrano la camionetta dei carabinieri che fa il “carosello” in piazza del Duomo a Milano e una ragazza ferita da un idrante della polizia a Bologna, che perde sangue da un occhio; a Bologna, nel 2025, un’altra ragazza aveva perso un occhio per un lacrimogeno durante una protesta contro il genocidio a Gaza.
-
-Mastrodonato, in *L’ordine* (2026), collega questi episodi alle repressioni del secondo dopoguerra e alla riforma del 1981, citando Igor Squeo (ucciso a Milano nel 2022) e Orlando Botti, ex carabiniere dei “carbonari” degli anni Settanta. Botti descriveva la polizia come “servizio al cittadino”, ma Mastrodonato osserva che le modalità operative sono rimaste di repressione, con “caroselli” e “tenaglie” ancora usati. Il libro evidenzia un pattern di violenza contro persone fragili: il 40 % delle morti è di origine straniera, spesso con disturbi psichici o tossicodipendenza. L’“excited delirium” viene invocato per giustificare interventi letali, come nei casi di Squeo, Federico Aldrovandi, Riccardo Magherini, Abderrahim Fakir e Michele Ferrulli, tutti legati al commissariato Mecenate di Milano.
-
-Alberto Nettuno, in *Minori dentro* (2026), mostra come la rieducazione del “minore deviante” si sia trasformata in un controllo su stranieri non accompagnati e giovani marginali, alimentato da decreti sicurezza (dal 2022 al 2026) e da un “panpenalismo” che criminalizza gruppi poveri. Mastrodonato conclude che il dispositivo emergenziale trasfigura il diritto penale, colpendo il soggetto anziché il fatto e creando un capro espiatorio per gestire le contraddizioni politiche e sociali.
-
-Il caso di Ramy Elgaml, morto a Milano a 19 anni nel 2024 durante un inseguimento dei carabinieri, e del suo amico Fares Bouzidi, evidenzia una dinamica di “colpevolezza per un crimine o supposto crimine di lieve entità”. Nonostante Ramy non indossasse il casco, la polizia lo ha inseguito per otto chilometri sospettando il furto di una collanina che non era avvenuto. Didier Fassin, medico e antropologo francese, analizza questa dinamica nella sua opera *La forza dell’ordine* (2013), partendo dalle rivolte del 2005 a Clichy‑sous‑Bois, scatenate dalla morte di Zyd Benna (17 anni) e Bouna Traoré (15 anni). Fassin attribuisce gli episodi alla profilazione razziale, descrivendo un modello operativo che mira a soggetti con caratteristiche definite, generando interazioni umilianti e degradanti. Cita un commissario che osserva come gli adolescenti delle periferie corrono davanti a un veicolo di polizia senza sapere perché, suggerendo un “riflesso” di inseguimento.
-
-Michele Di Giorgio, in *Il braccio armato del potere* (2024), analizza la polizia italiana dal fascismo a oggi, evidenziando che la sua funzione primaria è “mantenere un certo ordine sociale”. Sottolinea lo spirito di corpo, l’omertà e il ruolo delle istituzioni politiche, soprattutto nei casi di violenza a Genova (G8) e nella morte di Aldrovandi, evidenziando il danno alle categorie vulnerabili, migranti e soggetti razzializzati. Entrambi gli autori mostrano come la politica securitaria, attuata in contesti di disoccupazione e marginalità, sostituisca il welfare fallito, perpetuando pratiche di controllo e repressione radicate nella storia.
-
-• Le proteste di ottobre 2026 hanno evidenziato violenze poliziesche e una crescente tensione sociale.
-
-• Mastrodonato denuncia un pattern di repressione contro persone fragili, con il 40 % delle morti di origine straniera e l’uso dell’“excited delirium”.
-
-• Alberto Nettuno evidenzia la trasformazione della rieducazione dei minori in un controllo su stranieri non accompagnati, alimentato da decreti sicurezza.
-
-• Didier Fassin collega la dinamica di inseguimenti e arresti a una profilazione razziale sistemica, come nel caso di Ramy Elgaml.
-
-• Michele Di Giorgio traccia la continuità storica della polizia italiana dal fascismo, sottolineando il ruolo di ordine sociale, omertà e violenza verso gruppi vulnerabili.</description>
-      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Il Tascabile | <strong>Ambito:</strong> <em>Saggistica</em></p>
-    <hr>
-    <p><a class="zoom" href="https://www.iltascabile.com/wp-content/uploads/2026/12/Bismillah-cest-la-police.jpg"><img src="https://www.iltascabile.com/wp-content/uploads/2026/12/Bismillah-cest-la-police.jpg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
-    <p>Il 17 e il 24 ottobre 2026 hanno segnato due giornate di forte tensione di piazza in Italia. Il 17 ottobre si è svolta una manifestazione contro il carovita, con le vetrine delle multinazionali spaccate; il 24 ottobre è arrivata la risposta popolare alla militarizzazione richiesta dal governo Meloni. I social hanno mostrato un cambiamento di tono, sostenendo che anche in Italia si può “fare bene”. Le immagini più diffuse mostrano la camionetta dei carabinieri che fa il “carosello” in piazza del Duomo a Milano e una ragazza ferita da un idrante della polizia a Bologna, che perde sangue da un occhio; a Bologna, nel 2025, un’altra ragazza aveva perso un occhio per un lacrimogeno durante una protesta contro il genocidio a Gaza.</p>  
-
-<p>Mastrodonato, in *L’ordine* (2026), collega questi episodi alle repressioni del secondo dopoguerra e alla riforma del 1981, citando Igor Squeo (ucciso a Milano nel 2022) e Orlando Botti, ex carabiniere dei “carbonari” degli anni Settanta. Botti descriveva la polizia come “servizio al cittadino”, ma Mastrodonato osserva che le modalità operative sono rimaste di repressione, con “caroselli” e “tenaglie” ancora usati. Il libro evidenzia un pattern di violenza contro persone fragili: il 40 % delle morti è di origine straniera, spesso con disturbi psichici o tossicodipendenza. L’“excited delirium” viene invocato per giustificare interventi letali, come nei casi di Squeo, Federico Aldrovandi, Riccardo Magherini, Abderrahim Fakir e Michele Ferrulli, tutti legati al commissariato Mecenate di Milano.</p>  
-
-<p>Alberto Nettuno, in *Minori dentro* (2026), mostra come la rieducazione del “minore deviante” si sia trasformata in un controllo su stranieri non accompagnati e giovani marginali, alimentato da decreti sicurezza (dal 2022 al 2026) e da un “panpenalismo” che criminalizza gruppi poveri. Mastrodonato conclude che il dispositivo emergenziale trasfigura il diritto penale, colpendo il soggetto anziché il fatto e creando un capro espiatorio per gestire le contraddizioni politiche e sociali.</p>  
-
-<p>Il caso di Ramy Elgaml, morto a Milano a 19 anni nel 2024 durante un inseguimento dei carabinieri, e del suo amico Fares Bouzidi, evidenzia una dinamica di “colpevolezza per un crimine o supposto crimine di lieve entità”. Nonostante Ramy non indossasse il casco, la polizia lo ha inseguito per otto chilometri sospettando il furto di una collanina che non era avvenuto. Didier Fassin, medico e antropologo francese, analizza questa dinamica nella sua opera *La forza dell’ordine* (2013), partendo dalle rivolte del 2005 a Clichy‑sous‑Bois, scatenate dalla morte di Zyd Benna (17 anni) e Bouna Traoré (15 anni). Fassin attribuisce gli episodi alla profilazione razziale, descrivendo un modello operativo che mira a soggetti con caratteristiche definite, generando interazioni umilianti e degradanti. Cita un commissario che osserva come gli adolescenti delle periferie corrono davanti a un veicolo di polizia senza sapere perché, suggerendo un “riflesso” di inseguimento.</p>  
-
-<p>Michele Di Giorgio, in *Il braccio armato del potere* (2024), analizza la polizia italiana dal fascismo a oggi, evidenziando che la sua funzione primaria è “mantenere un certo ordine sociale”. Sottolinea lo spirito di corpo, l’omertà e il ruolo delle istituzioni politiche, soprattutto nei casi di violenza a Genova (G8) e nella morte di Aldrovandi, evidenziando il danno alle categorie vulnerabili, migranti e soggetti razzializzati. Entrambi gli autori mostrano come la politica securitaria, attuata in contesti di disoccupazione e marginalità, sostituisca il welfare fallito, perpetuando pratiche di controllo e repressione radicate nella storia.</p>  
-
-<ol>
-<li>Le proteste di ottobre 2026 hanno evidenziato violenze poliziesche e una crescente tensione sociale.</li>
-<li>Mastrodonato denuncia un pattern di repressione contro persone fragili, con il 40 % delle morti di origine straniera e l’uso dell’“excited delirium”.</li>
-<li>Alberto Nettuno evidenzia la trasformazione della rieducazione dei minori in un controllo su stranieri non accompagnati, alimentato da decreti sicurezza.</li>
-<li>Didier Fassin collega la dinamica di inseguimenti e arresti a una profilazione razziale sistemica, come nel caso di Ramy Elgaml.</li>
-<li>Michele Di Giorgio traccia la continuità storica della polizia italiana dal fascismo, sottolineando il ruolo di ordine sociale, omertà e violenza verso gruppi vulnerabili.</li>
-</ol>
-    
-    <hr>
-    <p><a href="https://www.iltascabile.com/societa/bismillah-est-police/">Leggi originale su Il Tascabile &rarr;</a></p></div>]]></content:encoded>
-      <guid isPermaLink="false">v18_https://www.iltascabile.com/societa/bismillah-est-police/</guid>
-      <enclosure url="https://www.iltascabile.com/wp-content/uploads/2026/12/Bismillah-cest-la-police.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 16 Dec 2026 03:36:07 +0000</pubDate>
-      <media:group>
-        <media:content url="https://www.iltascabile.com/wp-content/uploads/2026/12/Bismillah-cest-la-police.jpg" type="image/jpeg" medium="image"/>
-        <media:thumbnail url="https://www.iltascabile.com/wp-content/uploads/2026/12/Bismillah-cest-la-police.jpg"/>
       </media:group>
     </item>
     <item>
@@ -2713,57 +2369,6 @@ Giorgia Meloni, al G20, ha risposto a Putin ricordandogli che è stata la Russia
       </media:group>
     </item>
     <item>
-      <title>Pangea: “Con un occhio vicino alla briciola”. Sulla poesia di Elizabeth Bishop</title>
-      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/3f3893392fb9db8b.html</link>
-      <description>Il lettore racconta di aver scoperto Elizabeth Bishop “per caso”, guardando un film in cui la protagonista (Cameron Diaz) legge una sua poesia, provando la consueta sensazione che le parole sembrino rivolte a sé stessi.
-
-Recentemente Adelphi ha pubblicato Miracolo a colazione , la raccolta completa delle poesie della poetessa, tradotta da Damiano Abeni, Riccardo Duranti e Ottavio Fatica, con una nota di quest’ultimo.
-
-Il testo sottolinea come la biografia di Bishop sia segnata da “una successione di perdite”, che l’avrebbero portata a “negoziare con l’incertezza e la precarietà”. La sua osservazione è descritta come “minuziosa”, quasi timorosa di deformare ciò che vede, e la sua apparente naturalezza è il risultato di “un’attenzione e di un controllo rigoroso della forma”.
-
-La poetessa utilizza dettagli apparentemente marginali – “un occhio vicino alla briciola” – per aprire mondi metaforici, facendo del dettaglio il punto in cui “il mondo – dentro e fuori – diventa conoscibile”. Il suo stile è definito “visivo, sensoriale e molto attenta alla consistenza materiale delle cose”, privo di enfasi esplicita.
-
-Il tema ricorrente della perdita è presentato come “l’arte da imparare”, una struttura portante della sua opera che trasforma la precarietà in una forma di sopravvivenza. Le poesie mostrano come “le cose esistono per un tempo limitato” e come ogni paesaggio diventi “una forma di conoscenza di sé stessi”.
-
-Infine, l’articolo cita un passo poetico della Bishop e ricorda la copertina che riporta “Elizabeth Bishop (1911‑1979)”.
-
-• Scoperta di Bishop tramite un film e la sensazione di riconoscimento poetico.
-
-• Pubblicazione di Miracolo a colazione con traduzione e nota di Ottavio Fatica.
-
-• Osservazione minuziosa e controllo rigoroso della forma come tratti distintivi.
-
-• La perdita e la precarietà come temi centrali, trasformati in “arte di perdere”.
-
-• Dettagli marginali usati per aprire mondi metaforici e favorire la conoscenza di sé.</description>
-      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Pangea | <strong>Ambito:</strong> <em>Cultura</em></p>
-    <hr>
-    <p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/i__id16160_mw1000__1x-652x1024.jpg"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/i__id16160_mw1000__1x-652x1024.jpg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
-    <p>Il lettore racconta di aver scoperto Elizabeth Bishop “per caso”, guardando un film in cui la protagonista (Cameron Diaz) legge una sua poesia, provando la consueta sensazione che le parole sembrino rivolte a sé stessi.</p>  
-<p>Recentemente Adelphi ha pubblicato <em>Miracolo a colazione</em>, la raccolta completa delle poesie della poetessa, tradotta da Damiano Abeni, Riccardo Duranti e Ottavio Fatica, con una nota di quest’ultimo.</p>  
-<p>Il testo sottolinea come la biografia di Bishop sia segnata da “una successione di perdite”, che l’avrebbero portata a “negoziare con l’incertezza e la precarietà”. La sua osservazione è descritta come “minuziosa”, quasi timorosa di deformare ciò che vede, e la sua apparente naturalezza è il risultato di “un’attenzione e di un controllo rigoroso della forma”.</p>  
-<p>La poetessa utilizza dettagli apparentemente marginali – “un occhio vicino alla briciola” – per aprire mondi metaforici, facendo del dettaglio il punto in cui “il mondo – dentro e fuori – diventa conoscibile”. Il suo stile è definito “visivo, sensoriale e molto attenta alla consistenza materiale delle cose”, privo di enfasi esplicita.</p>  
-<p>Il tema ricorrente della perdita è presentato come “l’arte da imparare”, una struttura portante della sua opera che trasforma la precarietà in una forma di sopravvivenza. Le poesie mostrano come “le cose esistono per un tempo limitato” e come ogni paesaggio diventi “una forma di conoscenza di sé stessi”.</p>  
-<p>Infine, l’articolo cita un passo poetico della Bishop e ricorda la copertina che riporta “Elizabeth Bishop (1911‑1979)”.</p>  
-<ol>
-<li>Scoperta di Bishop tramite un film e la sensazione di riconoscimento poetico.</li>
-<li>Pubblicazione di <em>Miracolo a colazione</em> con traduzione e nota di Ottavio Fatica.</li>
-<li>Osservazione minuziosa e controllo rigoroso della forma come tratti distintivi.</li>
-<li>La perdita e la precarietà come temi centrali, trasformati in “arte di perdere”.</li>
-<li>Dettagli marginali usati per aprire mondi metaforici e favorire la conoscenza di sé.</li>
-</ol>
-    
-    <hr>
-    <p><a href="https://www.pangea.news/elizabeth-bishop-cettina-calio/">Leggi originale su Pangea &rarr;</a></p></div>]]></content:encoded>
-      <guid isPermaLink="false">v18_https://www.pangea.news/elizabeth-bishop-cettina-calio/</guid>
-      <enclosure url="https://www.pangea.news/pan/wp-content/uploads/2026/12/i__id16160_mw1000__1x-652x1024.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 16 Dec 2026 15:17:26 +0000</pubDate>
-      <media:group>
-        <media:content url="https://www.pangea.news/pan/wp-content/uploads/2026/12/i__id16160_mw1000__1x-652x1024.jpg" type="image/jpeg" medium="image"/>
-        <media:thumbnail url="https://www.pangea.news/pan/wp-content/uploads/2026/12/i__id16160_mw1000__1x-652x1024.jpg"/>
-      </media:group>
-    </item>
-    <item>
       <title>Indiscreto: L’immagine digitale nel tardo capitalismo</title>
       <link>https://lorenzoromani367.github.io/NewsFeed/articoli/c2e45448a5e00804.html</link>
       <description>Nel XIX secolo Stéphane Mallarmé afferma che ogni cosa esiste per finire in un libro; nel XX secolo Susan Sontag la riformula per la fotografia; nel XXI secolo l’autore sostiene che ogni cosa esiste per finire in un file immagine. Un trilione di immagini è riprodotto ogni giorno, superando il numero di galassie nell’universo.
@@ -2818,54 +2423,6 @@ Infine, l’autore collega la proliferazione di immagini di catastrofi (incendi 
       <media:group>
         <media:content url="https://lorenzoromani367.github.io/NewsFeed/articoli/img/f26f5bf4855a1363.jpg" type="image/jpeg" medium="image"/>
         <media:thumbnail url="https://lorenzoromani367.github.io/NewsFeed/articoli/img/f26f5bf4855a1363.jpg"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Pangea: “Il cammino della segreta saggezza degli animali”. Di volpi, serpenti e filosofi</title>
-      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/c9afcd7e359294d8.html</link>
-      <description>L’autore narra di un incontro notturno con una volpe che attraversa la strada, descrivendone l’aspetto insolito – più grossa, leggiadra, con una coda “nube pelosa” – e il suo comportamento tra i rifiuti e le villette. Dopo aver tentato di seguirla, la volpe scompare, trasformandosi nella sua immaginazione in una creatura con zampe lunghe che sembra aprire un sentiero per l’uomo.
-
-Il racconto si collega a una citazione di María Zambrano tratta da Note di un metodo (Edizioni degli Animali, traduzione e cura di Rosella Prezzo), dove si parla del “cammino della segreta saggezza dell’animale” e del rapporto ancestrale tra uomo e animali, tra imitazione e trasformazione.
-
-Secondo Zambrano, la poesia nasce dal sentiero tracciato dalla bestia e diventa il ponte ultimo tra l’uomo e il creato, superando la grammatica razionale e creando connessioni tra elementi naturali. La poesia è descritta come “animalesca”, capace di uccidere, vivificare e ricomporre ciò che è stato separato.
-
-Viene poi citato Wallace Stevens e il suo poemetto The Auroras of Autumn , introdotto sotto l’egida del serpente, simbolo di forma informe, veleno e sibilo, che rappresenta la poesia stessa. Il serpente è associato a tutti gli elementi naturali e a una dimensione divina.
-
-Infine, l’autore osserva un falco alla Verna, collegando la perfezione del rapace alla divinità, e menziona in copertina l’opera di Winslow Homer , The Fox Hunt (1893).
-
-• Incontro notturno con una volpe dal aspetto straordinario e la sua scomparsa misteriosa.
-
-• Riflessione filosofica di María Zambrano sulla saggezza animale e il ruolo della poesia come ponte tra uomo e natura.
-
-• Il serpente di Wallace Stevens come metafora della poesia, dell’informe e del divino.
-
-• La poesia è descritta come “animalesca”, capace di ricomporre ciò che è stato separato.
-
-• Riferimenti artistici: il falco alla Verna e la pittura di Winslow Homer, The Fox Hunt (1893).</description>
-      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Pangea | <strong>Ambito:</strong> <em>Cultura</em></p>
-    <hr>
-    <p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/Fox_Hunt_1893_Winslow_Homer.jpg"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/Fox_Hunt_1893_Winslow_Homer.jpg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
-    <p>L’autore narra di un incontro notturno con una volpe che attraversa la strada, descrivendone l’aspetto insolito – più grossa, leggiadra, con una coda “nube pelosa” – e il suo comportamento tra i rifiuti e le villette. Dopo aver tentato di seguirla, la volpe scompare, trasformandosi nella sua immaginazione in una creatura con zampe lunghe che sembra aprire un sentiero per l’uomo.</p>  
-<p>Il racconto si collega a una citazione di <strong>María Zambrano</strong> tratta da <em>Note di un metodo</em> (Edizioni degli Animali, traduzione e cura di Rosella Prezzo), dove si parla del “cammino della segreta saggezza dell’animale” e del rapporto ancestrale tra uomo e animali, tra imitazione e trasformazione.</p>  
-<p>Secondo Zambrano, la poesia nasce dal sentiero tracciato dalla bestia e diventa il ponte ultimo tra l’uomo e il creato, superando la grammatica razionale e creando connessioni tra elementi naturali. La poesia è descritta come “animalesca”, capace di uccidere, vivificare e ricomporre ciò che è stato separato.</p>  
-<p>Viene poi citato <strong>Wallace Stevens</strong> e il suo poemetto <em>The Auroras of Autumn</em>, introdotto sotto l’egida del serpente, simbolo di forma informe, veleno e sibilo, che rappresenta la poesia stessa. Il serpente è associato a tutti gli elementi naturali e a una dimensione divina.</p>  
-<p>Infine, l’autore osserva un falco alla Verna, collegando la perfezione del rapace alla divinità, e menziona in copertina l’opera di <strong>Winslow Homer</strong>, <em>The Fox Hunt</em> (1893).</p>  
-<ol>
-<li>Incontro notturno con una volpe dal aspetto straordinario e la sua scomparsa misteriosa.</li>
-<li>Riflessione filosofica di María Zambrano sulla saggezza animale e il ruolo della poesia come ponte tra uomo e natura.</li>
-<li>Il serpente di Wallace Stevens come metafora della poesia, dell’informe e del divino.</li>
-<li>La poesia è descritta come “animalesca”, capace di ricomporre ciò che è stato separato.</li>
-<li>Riferimenti artistici: il falco alla Verna e la pittura di Winslow Homer, <em>The Fox Hunt</em> (1893).</li>
-</ol>
-    <p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/Mistici.png"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/Mistici.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/09/image001-2.png"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/09/image001-2.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/06/mockup-briganti.png"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/06/mockup-briganti.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/05/IMG_1138.png"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/05/IMG_1138.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/03/thompsonmockup.png"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/03/thompsonmockup.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/Anton_Graff_-_Friedrich_Schiller.jpg"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/Anton_Graff_-_Friedrich_Schiller.jpg" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/98005-ESCHER_The-Second-Day-of-the-Creation.jpg"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/98005-ESCHER_The-Second-Day-of-the-Creation.jpg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
-    <hr>
-    <p><a href="https://www.pangea.news/zambrano-volpi-animali/">Leggi originale su Pangea &rarr;</a></p></div>]]></content:encoded>
-      <guid isPermaLink="false">v18_https://www.pangea.news/zambrano-volpi-animali/</guid>
-      <enclosure url="https://www.pangea.news/pan/wp-content/uploads/2026/12/Fox_Hunt_1893_Winslow_Homer.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 17 Dec 2026 05:13:33 +0000</pubDate>
-      <media:group>
-        <media:content url="https://www.pangea.news/pan/wp-content/uploads/2026/12/Fox_Hunt_1893_Winslow_Homer.jpg" type="image/jpeg" medium="image"/>
-        <media:thumbnail url="https://www.pangea.news/pan/wp-content/uploads/2026/12/Fox_Hunt_1893_Winslow_Homer.jpg"/>
       </media:group>
     </item>
     <item>
@@ -3237,6 +2794,401 @@ Viene inoltre evidenziata la speculazione legata alle richieste di allacciamento
     <p><a href="https://t.me/filosofiastramba/1452">Leggi originale su Filosofia Stramba &rarr;</a></p></div>]]></content:encoded>
       <guid isPermaLink="false">v18_https://t.me/filosofiastramba/1452</guid>
       <pubDate>Thu, 17 Dec 2026 15:08:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Il Tascabile: Occidente e giustizia</title>
+      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/2c4c5acb1617ea6c.html</link>
+      <description>Nel settimo capitolo dell’ Eutifrone , Platone fa pronunciare a Socrate un interrogativo sul giusto e l’ingiusto, mettendo in dubbio l’esistenza di un criterio oggettivo di misura e anticipando le dispute che da sempre attraversano la storia, soprattutto quando si affrontano temi laici quali giustizia, diritto e politica su scala planetaria.
+
+Gustavo Gozzi, professore ordinario di Storia delle dottrine politiche all’Università di Bologna, riprende questo passo in Occidente e giustizia. Crisi di una civiltà e fragilità delle democrazie (2026) per indagare il conflitto tra la proclamazione occidentale di “una grande civiltà del diritto e dei diritti” e il reale dominio coloniale‑imperialista su Asia, Africa e America Latina. Evidenzia la “fabbricazione dell’alterità” e la discriminazione sistematica, legalizzata, che ha accompagnato lo sviluppo occidentale, nonché il declino dell’egemonia e il logorante arretramento delle democrazie in una società di mercato globalizzata, dominata dagli Stati Uniti.
+
+Il libro collega liberalismo e colonialismo, mostrando nella teoria di John Locke una contraddizione: la legittimazione della proprietà privata e dell’appropriazione del suolo dei nativi americani come “servizio al bene comune”. Da qui nasce un universalismo recintato, capace di proclamare dignità e al contempo giustificare il dominio sui non‑occidentali. Gozzi analizza le proposte post‑decoloniali – giustizia distributiva, dividendo globale delle risorse – e, ispirandosi ad Amartya Sen, propone un capovolgimento metodologico: concentrarsi sull’eliminazione delle ingiustizie palese, come l’abolizione della schiavitù nel 1833.
+
+Propone quindi un costituzionalismo globale multilivello, non un governo mondiale, ma un ordine sovrastatale che estenda i diritti fondamentali oltre le frontiere nazionali, rispondendo a sfide quali transizione energetica, migrazioni intercontinentali e povertà. Evidenzia il declino dell’egemonia euro‑americana, l’ascesa della Cina e le tensioni dal conflitto russo‑ucraino del 2022.
+
+Il lavoro di Onuma, citato da Gozzi, mette a fuoco il passaggio dal giusnaturalismo europeo dei secoli XVII‑XVIII, coesistente con ordinamenti autonomi come il siyar islamico o il sistema sinocentrico dei tributi, al giuspositivismo del XIX secolo, quando l’ ius publicum europaeum compressa il diritto internazionale con un dispositivo esclusivo che riservava alle sole realtà occidentali, in chiave eurocentrica, l’etichetta di “civilizzate”. Da qui nasce la convinzione occidentale di superiorità da ostentare, esportare o imporre, e il primo impulso verso “un sistema normativo monoregionale con pretesa di universalità”, avviato a metà Ottocento e stabile fino alla seconda metà del Novecento.
+
+Oggi lo status quo, con l’affermazione di nazioni e nozioni non occidentali, è in profonda mutazione. Gozzi osserva che, oltre al tramonto occidentale profetizzato, si registra una rinascita: si sposta la prospettiva da uno stato‑centrico a una più human‑centred , che mette al centro reti non nazionali, soggetti non statali, individui e minoranze. Due tendenze parallele – la dialettica tra potenze affermate ed emergenti e l’ampia ristrutturazione delle norme internazionali – caratterizzano questo nuovo assetto.
+
+• Critica della contraddizione tra la retorica occidentale di diritti universali e il dominio coloniale‑imperialista.
+
+• Analisi del legame tra liberalismo lockiano e giustificazione del possesso delle terre dei popoli indigeni.
+
+• Proposta di un costituzionalismo globale multilivello per estendere diritti fondamentali oltre le frontiere nazionali.
+
+• Riflesso storico del passaggio dal giusnaturalismo al giuspositivismo eurocentrico e le sue conseguenze.
+
+• Transizione verso una prospettiva “human‑centred” che privilegia reti non statali, individui e minoranze.</description>
+      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Il Tascabile | <strong>Ambito:</strong> <em>Saggistica</em></p>
+    <hr>
+    <p><a class="zoom" href="https://www.iltascabile.com/wp-content/uploads/2026/12/Occidente-e-giustizia-di-Gustavo-Gozzi.png"><img src="https://www.iltascabile.com/wp-content/uploads/2026/12/Occidente-e-giustizia-di-Gustavo-Gozzi.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <p>Nel settimo capitolo dell’<em>Eutifrone</em>, Platone fa pronunciare a Socrate un interrogativo sul giusto e l’ingiusto, mettendo in dubbio l’esistenza di un criterio oggettivo di misura e anticipando le dispute che da sempre attraversano la storia, soprattutto quando si affrontano temi laici quali giustizia, diritto e politica su scala planetaria.</p>
+
+<p>Gustavo Gozzi, professore ordinario di Storia delle dottrine politiche all’Università di Bologna, riprende questo passo in <em>Occidente e giustizia. Crisi di una civiltà e fragilità delle democrazie</em> (2026) per indagare il conflitto tra la proclamazione occidentale di “una grande civiltà del diritto e dei diritti” e il reale dominio coloniale‑imperialista su Asia, Africa e America Latina. Evidenzia la “fabbricazione dell’alterità” e la discriminazione sistematica, legalizzata, che ha accompagnato lo sviluppo occidentale, nonché il declino dell’egemonia e il logorante arretramento delle democrazie in una società di mercato globalizzata, dominata dagli Stati Uniti.</p>
+
+<p>Il libro collega liberalismo e colonialismo, mostrando nella teoria di John Locke una contraddizione: la legittimazione della proprietà privata e dell’appropriazione del suolo dei nativi americani come “servizio al bene comune”. Da qui nasce un universalismo recintato, capace di proclamare dignità e al contempo giustificare il dominio sui non‑occidentali. Gozzi analizza le proposte post‑decoloniali – giustizia distributiva, dividendo globale delle risorse – e, ispirandosi ad Amartya Sen, propone un capovolgimento metodologico: concentrarsi sull’eliminazione delle ingiustizie palese, come l’abolizione della schiavitù nel 1833.</p>
+
+<p>Propone quindi un costituzionalismo globale multilivello, non un governo mondiale, ma un ordine sovrastatale che estenda i diritti fondamentali oltre le frontiere nazionali, rispondendo a sfide quali transizione energetica, migrazioni intercontinentali e povertà. Evidenzia il declino dell’egemonia euro‑americana, l’ascesa della Cina e le tensioni dal conflitto russo‑ucraino del 2022.</p>
+
+<p>Il lavoro di Onuma, citato da Gozzi, mette a fuoco il passaggio dal giusnaturalismo europeo dei secoli XVII‑XVIII, coesistente con ordinamenti autonomi come il siyar islamico o il sistema sinocentrico dei tributi, al giuspositivismo del XIX secolo, quando l’<em>ius publicum europaeum</em> compressa il diritto internazionale con un dispositivo esclusivo che riservava alle sole realtà occidentali, in chiave eurocentrica, l’etichetta di “civilizzate”. Da qui nasce la convinzione occidentale di superiorità da ostentare, esportare o imporre, e il primo impulso verso “un sistema normativo monoregionale con pretesa di universalità”, avviato a metà Ottocento e stabile fino alla seconda metà del Novecento.</p>
+
+<p>Oggi lo status quo, con l’affermazione di nazioni e nozioni non occidentali, è in profonda mutazione. Gozzi osserva che, oltre al tramonto occidentale profetizzato, si registra una rinascita: si sposta la prospettiva da uno stato‑centrico a una più <em>human‑centred</em>, che mette al centro reti non nazionali, soggetti non statali, individui e minoranze. Due tendenze parallele – la dialettica tra potenze affermate ed emergenti e l’ampia ristrutturazione delle norme internazionali – caratterizzano questo nuovo assetto.</p>
+
+<ol>
+<li><strong>Critica della contraddizione tra la retorica occidentale di diritti universali e il dominio coloniale‑imperialista.</strong></li>
+<li><strong>Analisi del legame tra liberalismo lockiano e giustificazione del possesso delle terre dei popoli indigeni.</strong></li>
+<li><strong>Proposta di un costituzionalismo globale multilivello per estendere diritti fondamentali oltre le frontiere nazionali.</strong></li>
+<li><strong>Riflesso storico del passaggio dal giusnaturalismo al giuspositivismo eurocentrico e le sue conseguenze.</strong></li>
+<li><strong>Transizione verso una prospettiva “human‑centred” che privilegia reti non statali, individui e minoranze.</strong></li>
+</ol>
+    
+    <hr>
+    <p><a href="https://www.iltascabile.com/recensioni/occidente-giustizia-gustavo-gozzi/">Leggi originale su Il Tascabile &rarr;</a></p></div>]]></content:encoded>
+      <guid isPermaLink="false">v18_https://www.iltascabile.com/recensioni/occidente-giustizia-gustavo-gozzi/</guid>
+      <enclosure url="https://www.iltascabile.com/wp-content/uploads/2026/12/Occidente-e-giustizia-di-Gustavo-Gozzi.png" length="0" type="image/png"/>
+      <pubDate>Fri, 18 Dec 2026 14:49:51 +0000</pubDate>
+      <media:group>
+        <media:content url="https://www.iltascabile.com/wp-content/uploads/2026/12/Occidente-e-giustizia-di-Gustavo-Gozzi.png" type="image/png" medium="image"/>
+        <media:thumbnail url="https://www.iltascabile.com/wp-content/uploads/2026/12/Occidente-e-giustizia-di-Gustavo-Gozzi.png"/>
+      </media:group>
+    </item>
+    <item>
+      <title>The Italian Review: STARE SOLI</title>
+      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/e5d1e9aa17be5783.html</link>
+      <description>Eva Baltasar, poetessa e scrittrice di Barcellona, ha vinto il Premio Miquel de Palol nel 2008 con la raccolta poetica Laila e ha esordito in prosa nel 2012 con i racconti El camí de les flors . In Italia sono stati pubblicati Permafrost (2019), Boulder (2021) e Mammut (2023), tutti curati da Amaranta Sbardella, la stessa traduttrice di Decadenza e fascino . Quest’ultimo romanzo, vincitore del Prix Médicis Étranger nel novembre 2026, è descritto come un “testo doppio” che indaga la solitudine di una donna in una città sempre più ostile, una lotta “tuti contro tutti” alla ricerca di benessere e dialogo interiore.
+
+Nel corso dell’intervista, Baltasar sostiene che l’intimità autentica nasce dalla capacità di stare soli, distinguendo la solitudine voluta (un dono e una responsabilità da trasmettere) dalla solitudine subita , definita “una delle epidemie del nostro tempo”.
+
+Riguardo al passaggio dalla poesia alla prosa, l’autrice afferma che il lavoro poetico sul linguaggio continua anche nella prosa: cerca ritmo, musicalità e immagini, trattando la scrittura come una “danza” e una “relazione amorosa” con il linguaggio, più che come pura narrazione.
+
+Spiega inoltre la struttura di Decadenza e fascino , che presenta due movimenti: la decadenza personale della protagonista e la decadenza di un’intera civiltà. La protagonista, in risposta al trauma, crea una religione personale, trasformando la sua casa in un tempio e vivendo una perenne adorazione, rendendo il romanzo al contempo una storia di redenzione e di orrore.
+
+Infine, Baltasar non si definisce un’autrice politica, ma riconosce che i suoi romanzi, ritratti di donne contemporanee, inevitabilmente riflettono le fragilità, le ingiustizie e i conflitti della nostra epoca, facendo emergere una critica politica senza perseguirla esplicitamente.
+
+• Solitudine volontaria vs. subita: la prima è un dono educativo, la seconda un’epidemia contemporanea.
+
+• Poesia e prosa: la poetica del linguaggio permea la sua prosa, creando ritmo e immagini.
+
+• Struttura di Decadenza e fascino: doppia decadenza (personale e civile) con una svolta spirituale.
+
+• Dimensione politica: i romanzi offrono ritratti femminili che, sullo sfondo, denunciano le ingiustizie sociali dell’epoca.</description>
+      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> The Italian Review | <strong>Ambito:</strong> <em>Critica</em></p>
+    <hr>
+    <p><a class="zoom" href="https://www.theitalianreview.com/wp-content/uploads/2026/12/120_Baltasar_Cover.png"><img src="https://www.theitalianreview.com/wp-content/uploads/2026/12/120_Baltasar_Cover.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <p>Eva Baltasar, poetessa e scrittrice di Barcellona, ha vinto il Premio Miquel de Palol nel 2008 con la raccolta poetica <em>Laila</em> e ha esordito in prosa nel 2012 con i racconti <em>El camí de les flors</em>. In Italia sono stati pubblicati <em>Permafrost</em> (2019), <em>Boulder</em> (2021) e <em>Mammut</em> (2023), tutti curati da Amaranta Sbardella, la stessa traduttrice di <em>Decadenza e fascino</em>. Quest’ultimo romanzo, vincitore del Prix Médicis Étranger nel novembre 2026, è descritto come un “testo doppio” che indaga la solitudine di una donna in una città sempre più ostile, una lotta “tuti contro tutti” alla ricerca di benessere e dialogo interiore.</p>
+
+<p>Nel corso dell’intervista, Baltasar sostiene che l’intimità autentica nasce dalla capacità di stare soli, distinguendo la <strong>solitudine voluta</strong> (un dono e una responsabilità da trasmettere) dalla <strong>solitudine subita</strong>, definita “una delle epidemie del nostro tempo”.</p>
+
+<p>Riguardo al passaggio dalla poesia alla prosa, l’autrice afferma che il lavoro poetico sul linguaggio continua anche nella prosa: cerca ritmo, musicalità e immagini, trattando la scrittura come una “danza” e una “relazione amorosa” con il linguaggio, più che come pura narrazione.</p>
+
+<p>Spiega inoltre la struttura di <em>Decadenza e fascino</em>, che presenta due movimenti: la decadenza personale della protagonista e la decadenza di un’intera civiltà. La protagonista, in risposta al trauma, crea una religione personale, trasformando la sua casa in un tempio e vivendo una perenne adorazione, rendendo il romanzo al contempo una storia di redenzione e di orrore.</p>
+
+<p>Infine, Baltasar non si definisce un’autrice politica, ma riconosce che i suoi romanzi, ritratti di donne contemporanee, inevitabilmente riflettono le fragilità, le ingiustizie e i conflitti della nostra epoca, facendo emergere una critica politica senza perseguirla esplicitamente.</p>
+
+<ol>
+<li><strong>Solitudine volontaria vs. subita:</strong> la prima è un dono educativo, la seconda un’epidemia contemporanea.</li>
+<li><strong>Poesia e prosa:</strong> la poetica del linguaggio permea la sua prosa, creando ritmo e immagini.</li>
+<li><strong>Struttura di Decadenza e fascino:</strong> doppia decadenza (personale e civile) con una svolta spirituale.</li>
+<li><strong>Dimensione politica:</strong> i romanzi offrono ritratti femminili che, sullo sfondo, denunciano le ingiustizie sociali dell’epoca.</li>
+</ol>
+    
+    <hr>
+    <p><a href="https://www.theitalianreview.com/stare-soli/">Leggi originale su The Italian Review &rarr;</a></p></div>]]></content:encoded>
+      <guid isPermaLink="false">v18_https://www.theitalianreview.com/stare-soli/</guid>
+      <enclosure url="https://www.theitalianreview.com/wp-content/uploads/2026/12/120_Baltasar_Cover.png" length="0" type="image/png"/>
+      <pubDate>Fri, 18 Dec 2026 14:50:51 +0000</pubDate>
+      <media:group>
+        <media:content url="https://www.theitalianreview.com/wp-content/uploads/2026/12/120_Baltasar_Cover.png" type="image/png" medium="image"/>
+        <media:thumbnail url="https://www.theitalianreview.com/wp-content/uploads/2026/12/120_Baltasar_Cover.png"/>
+      </media:group>
+    </item>
+    <item>
+      <title>IrpiMedia (Inchieste): La triplice frontiera: la produzione di anfetamine fra Paesi Bassi, Belgio e Germania</title>
+      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/0c9ffe7ac2cbae27.html</link>
+      <description>Kerpen, cittadina tedesca di 66 000 abitanti nella Renania‑Palatinato, si trova a tre quarti d’ora dal confine belga e olandese, al centro di importanti corridoi logistici europei. In quest’area, che comprende Paesi Bassi, Belgio e Germania, è concentrata la produzione europea di anfetamine, con un giro d’affari di almeno 1,1 miliardi di euro l’anno gestito da circa 200 imprenditori criminali olandesi, supportati da 10 000 “cuochi” sostituibili e da una cinquantina di investitori intoccabili residenti all’estero.
+
+Negli ultimi diciotto mesi sono stati scoperti quasi 30 laboratori entro un raggio di un’ora d’auto, trasformando la provincia in una catena di montaggio di droghe sintetiche. Un caso emblematico è il laboratorio di Kerpen avviato nell’autunno 2024 da “lo Chef”, trafficante olandese, che ha convertito una vecchia azienda agricola in una fabbrica di anfetamine base. In sei mesi il sito ha prodotto 1,8 tonnellate di prodotto grezzo, da cui si ricava una tonnellata di anfetamina commerciale dal valore di 2‑2,5 milioni di euro. Il raid di giugno 2025, parte dell’operazione Europol “Fabryka”, ha portato alla condanna di lo Chef a 11 anni, del corriere a 8 anni e sei mesi, e del proprietario a due anni sospesi; gli investitori olandesi sono rimasti impuniti.
+
+Il mercato delle anfetamine, con un quarto della produzione mondiale in Europa, è in espansione: una pasticca di MDMA costa 0,25 € in produzione e si vende tra 5 e 15 €, fino a 40 € nel Regno Unito. La regione, attraversata da autostrade, canali e ferrovie, consente di attraversare due frontiere in poco più di un’ora, favorendo il traffico grazie alla libera circolazione di Schengen, mentre le indagini rimangono limitate ai confini nazionali.
+
+L’organizzazione è acefala: circa 200 gestori olandesi coordinano i laboratori, 10 000 cuochi improvvisati eseguono la sintesi, mentre chimici e tecnici professionisti forniscono procedure e impianti su misura. Alcuni “imprenditori del crimine” gestiscono più fasi del ciclo produttivo, controllando sia la sintesi sia l’esportazione, a seconda delle loro capacità manageriali e dei contatti. In cima alla gerarchia vi sono gli investitori, circa una cinquantina, tutti residenti all’estero in paesi senza accordi di estradizione con l’UE (Dubai, stati africani del Golfo di Guinea, Sud‑America o Sud‑Est asiatico), che percepiscono la quota maggiore dei ricavi e vivono nell’anonimato.
+
+Le indagini si basano su segnalazioni anonime, tracciamento di discariche clandestine, monitoraggio di sversamenti ambientali e coordinamento con autorità portuali; le sostanze sequestrate sono analizzate in laboratori specializzati e inserite in un database per mappare le linee di approvvigionamento. Solo quest’anno è stata creata una task force permanente, l’Alleanza Euro‑regionale delle polizie, che riunisce agenzie olandesi, belghe e tedesche.
+
+Sul territorio, i laboratori si annidano lungo le arterie autostradali. A Diepenbeek (Limburg belga) la N76 taglia il paese e, a pochi incroci, si trovano capannoni e il polo logistico fluviale di Genk, collegato al porto di Anversa. Qui John, che commercia oggetti di seconda mano, ha scoperto un laboratorio di 4‑MMC nella casa vicina, “nella zona ce ne sono a centinaia”, afferma la moglie. A Pelt, Antonis, edile, ha affittato un magazzino a un amico senzatetto; l’amico ha allestito un laboratorio di sostanze da taglio. Antonis è stato arrestato.
+
+• La zona di confine tra Paesi Bassi, Belgio e Germania concentra la produzione europea di anfetamine, con un giro d’affari di almeno 1,1 miliardi di euro l’anno.
+
+• L’organizzazione è acefala: circa 200 gestori olandesi, 10 000 cuochi e una cinquantina di investitori esteri intoccabili.
+
+• Un singolo laboratorio di Kerpen ha prodotto 1,8 tonnellate di prodotto grezzo in sei mesi, generando circa 2‑2,5 milioni di euro di valore commerciale.
+
+• Il mercato europeo delle anfetamine è in crescita, con una produzione che rappresenta un quarto della produzione mondiale.
+
+• Le autorità hanno istituito l’Alleanza Euro‑regionale delle polizie per coordinare le indagini transfrontaliere.</description>
+      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> IrpiMedia (Inchieste) | <strong>Ambito:</strong> <em>Inchiesta</em></p>
+    <hr>
+    <p><a class="zoom" href="https://www.irpimedia.eu/wp-content/uploads/2026/12/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania-laboratorio.webp"><img src="https://www.irpimedia.eu/wp-content/uploads/2026/12/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania-laboratorio.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <p>Kerpen, cittadina tedesca di 66 000 abitanti nella Renania‑Palatinato, si trova a tre quarti d’ora dal confine belga e olandese, al centro di importanti corridoi logistici europei. In quest’area, che comprende Paesi Bassi, Belgio e Germania, è concentrata la produzione europea di anfetamine, con un giro d’affari di almeno 1,1 miliardi di euro l’anno gestito da circa 200 imprenditori criminali olandesi, supportati da 10 000 “cuochi” sostituibili e da una cinquantina di investitori intoccabili residenti all’estero.</p>
+
+<p>Negli ultimi diciotto mesi sono stati scoperti quasi 30 laboratori entro un raggio di un’ora d’auto, trasformando la provincia in una catena di montaggio di droghe sintetiche. Un caso emblematico è il laboratorio di Kerpen avviato nell’autunno 2024 da “lo Chef”, trafficante olandese, che ha convertito una vecchia azienda agricola in una fabbrica di anfetamine base. In sei mesi il sito ha prodotto 1,8 tonnellate di prodotto grezzo, da cui si ricava una tonnellata di anfetamina commerciale dal valore di 2‑2,5 milioni di euro. Il raid di giugno 2025, parte dell’operazione Europol “Fabryka”, ha portato alla condanna di lo Chef a 11 anni, del corriere a 8 anni e sei mesi, e del proprietario a due anni sospesi; gli investitori olandesi sono rimasti impuniti.</p>
+
+<p>Il mercato delle anfetamine, con un quarto della produzione mondiale in Europa, è in espansione: una pasticca di MDMA costa 0,25 € in produzione e si vende tra 5 e 15 €, fino a 40 € nel Regno Unito. La regione, attraversata da autostrade, canali e ferrovie, consente di attraversare due frontiere in poco più di un’ora, favorendo il traffico grazie alla libera circolazione di Schengen, mentre le indagini rimangono limitate ai confini nazionali.</p>
+
+<p>L’organizzazione è acefala: circa 200 gestori olandesi coordinano i laboratori, 10 000 cuochi improvvisati eseguono la sintesi, mentre chimici e tecnici professionisti forniscono procedure e impianti su misura. Alcuni “imprenditori del crimine” gestiscono più fasi del ciclo produttivo, controllando sia la sintesi sia l’esportazione, a seconda delle loro capacità manageriali e dei contatti. In cima alla gerarchia vi sono gli investitori, circa una cinquantina, tutti residenti all’estero in paesi senza accordi di estradizione con l’UE (Dubai, stati africani del Golfo di Guinea, Sud‑America o Sud‑Est asiatico), che percepiscono la quota maggiore dei ricavi e vivono nell’anonimato.</p>
+
+<p>Le indagini si basano su segnalazioni anonime, tracciamento di discariche clandestine, monitoraggio di sversamenti ambientali e coordinamento con autorità portuali; le sostanze sequestrate sono analizzate in laboratori specializzati e inserite in un database per mappare le linee di approvvigionamento. Solo quest’anno è stata creata una task force permanente, l’Alleanza Euro‑regionale delle polizie, che riunisce agenzie olandesi, belghe e tedesche.</p>
+
+<p>Sul territorio, i laboratori si annidano lungo le arterie autostradali. A Diepenbeek (Limburg belga) la N76 taglia il paese e, a pochi incroci, si trovano capannoni e il polo logistico fluviale di Genk, collegato al porto di Anversa. Qui John, che commercia oggetti di seconda mano, ha scoperto un laboratorio di 4‑MMC nella casa vicina, “nella zona ce ne sono a centinaia”, afferma la moglie. A Pelt, Antonis, edile, ha affittato un magazzino a un amico senzatetto; l’amico ha allestito un laboratorio di sostanze da taglio. Antonis è stato arrestato.</p>
+
+<ol>
+<li>La zona di confine tra Paesi Bassi, Belgio e Germania concentra la produzione europea di anfetamine, con un giro d’affari di almeno 1,1 miliardi di euro l’anno.</li>
+<li>L’organizzazione è acefala: circa 200 gestori olandesi, 10 000 cuochi e una cinquantina di investitori esteri intoccabili.</li>
+<li>Un singolo laboratorio di Kerpen ha prodotto 1,8 tonnellate di prodotto grezzo in sei mesi, generando circa 2‑2,5 milioni di euro di valore commerciale.</li>
+<li>Il mercato europeo delle anfetamine è in crescita, con una produzione che rappresenta un quarto della produzione mondiale.</li>
+<li>Le autorità hanno istituito l’Alleanza Euro‑regionale delle polizie per coordinare le indagini transfrontaliere.</li>
+</ol>
+    <p><a class="zoom" href="https://www.irpimedia.eu/wp-content/uploads/2026/12/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania-porto-limburg.webp"><img src="https://www.irpimedia.eu/wp-content/uploads/2026/12/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania-porto-limburg.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.irpimedia.eu/wp-content/uploads/2026/12/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania-pelt.webp"><img src="https://www.irpimedia.eu/wp-content/uploads/2026/12/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania-pelt.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <hr>
+    <p><a href="https://www.irpimedia.eu/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania/">Leggi originale su IrpiMedia (Inchieste) &rarr;</a></p></div>]]></content:encoded>
+      <guid isPermaLink="false">v18_https://www.irpimedia.eu/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania/</guid>
+      <enclosure url="https://www.irpimedia.eu/wp-content/uploads/2026/12/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania-laboratorio.webp" length="0" type="image/webp"/>
+      <pubDate>Fri, 18 Dec 2026 14:52:55 +0000</pubDate>
+      <media:group>
+        <media:content url="https://www.irpimedia.eu/wp-content/uploads/2026/12/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania-laboratorio.webp" type="image/webp" medium="image"/>
+        <media:thumbnail url="https://www.irpimedia.eu/wp-content/uploads/2026/12/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania-laboratorio.webp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Narratively: GUARDA: Una lettura dal vivo con Susan Shapiro</title>
+      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/65c36a21ef0ffd71.html</link>
+      <description>Potrei ascoltare per sempre l’autrice bestseller e professoressa leggere dal suo lavoro, così come chiacchierare con lei sui saggi personali. Il suo umorismo arguto traspare in ogni frase che legge, e il suo entusiasmo per l’arte della scrittura, per capire esattamente ciò di cui un testo ha bisogno e per dispensare consigli a studenti e lettori, è una gioia da assaporare. Mi sono trovato a sorridere per tutta la durata della nostra conversazione.
+
+Se ti sei perso questa lettura dal vivo e la sessione di domande e risposte, ti consiglio vivamente di guardarla: Susan legge un estratto del suo pezzo “Can You Have Empty Nest Syndrome If You Never Had a Full Nest?” e condivide i retroscena su come è nato. Inoltre, se non sei ancora abbonato ma stai valutando l’idea, questo video potrebbe convincerti.
+
+Che tu ami ascoltare gli autori leggere le proprie opere ad alta voce o che tu sia uno scrittore di saggi in cerca di consigli esperti, questo contenuto è pensato per te.
+
+• Leggere e ascoltare Susan Shapiro è un’esperienza divertente e ispirante.
+
+• Il video include una lettura del suo saggio “Can You Have Empty Nest Syndrome If You Never Had a Full Nest?” e i retroscena della sua creazione.
+
+• È consigliato sia a chi ama le letture ad alta voce sia a chi scrive saggi e cerca consigli professionali.
+
+• Il contenuto può spingere i non abbonati a sottoscrivere il servizio.
+
+• Il tono dell’autrice è caratterizzato da umorismo arguto e grande entusiasmo per la scrittura.</description>
+      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Narratively | <strong>Ambito:</strong> <em>Narrativa</em></p>
+    <hr>
+    <p><a class="zoom" href="https://substack-video.s3.amazonaws.com/video_upload/post/229771707/dcefd388-b894-4942-81b0-d6e2282eec83/transcoded-135032.png"><img src="https://substack-video.s3.amazonaws.com/video_upload/post/229771707/dcefd388-b894-4942-81b0-d6e2282eec83/transcoded-135032.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <p>Potrei ascoltare per sempre l’autrice bestseller e professoressa leggere dal suo lavoro, così come chiacchierare con lei sui saggi personali. Il suo umorismo arguto traspare in ogni frase che legge, e il suo entusiasmo per l’arte della scrittura, per capire esattamente ciò di cui un testo ha bisogno e per dispensare consigli a studenti e lettori, è una gioia da assaporare. Mi sono trovato a sorridere per tutta la durata della nostra conversazione.</p>  
+<p>Se ti sei perso questa lettura dal vivo e la sessione di domande e risposte, ti consiglio vivamente di guardarla: Susan legge un estratto del suo pezzo “Can You Have Empty Nest Syndrome If You Never Had a Full Nest?” e condivide i retroscena su come è nato. Inoltre, se non sei ancora abbonato ma stai valutando l’idea, questo video potrebbe convincerti.</p>  
+<p>Che tu ami ascoltare gli autori leggere le proprie opere ad alta voce o che tu sia uno scrittore di saggi in cerca di consigli esperti, questo contenuto è pensato per te.</p>  
+<ol>  
+<li><strong>Leggere e ascoltare Susan Shapiro è un’esperienza divertente e ispirante.</strong></li>  
+<li><strong>Il video include una lettura del suo saggio “Can You Have Empty Nest Syndrome If You Never Had a Full Nest?” e i retroscena della sua creazione.</strong></li>  
+<li><strong>È consigliato sia a chi ama le letture ad alta voce sia a chi scrive saggi e cerca consigli professionali.</strong></li>  
+<li><strong>Il contenuto può spingere i non abbonati a sottoscrivere il servizio.</strong></li>  
+<li><strong>Il tono dell’autrice è caratterizzato da umorismo arguto e grande entusiasmo per la scrittura.</strong></li>  
+</ol>
+    
+    <hr>
+    <p><a href="https://www.narratively.com/p/watch-live-reading-with-susan-shapiro">Leggi originale su Narratively &rarr;</a></p></div>]]></content:encoded>
+      <guid isPermaLink="false">v18_https://www.narratively.com/p/watch-live-reading-with-susan-shapiro</guid>
+      <enclosure url="https://substack-video.s3.amazonaws.com/video_upload/post/229771707/dcefd388-b894-4942-81b0-d6e2282eec83/transcoded-135032.png" length="0" type="image/png"/>
+      <pubDate>Fri, 18 Dec 2026 14:53:52 +0000</pubDate>
+      <media:group>
+        <media:content url="https://substack-video.s3.amazonaws.com/video_upload/post/229771707/dcefd388-b894-4942-81b0-d6e2282eec83/transcoded-135032.png" type="image/png" medium="image"/>
+        <media:thumbnail url="https://substack-video.s3.amazonaws.com/video_upload/post/229771707/dcefd388-b894-4942-81b0-d6e2282eec83/transcoded-135032.png"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Pangea: “Credo nel mio cuore”. Su profezia e speranza</title>
+      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/55175b6d7292cbe4.html</link>
+      <description>Il profeta, dal greco πρό + φημί , è colui che, ispirato da Dio, “parla prima” del futuro leggendo il presente alla luce della promessa: “Nella speranza infatti siamo stati salvati… se speriamo quello che non vediamo, lo attendiamo con perseveranza”[1]. La sua virtù è la vigilanza, come le dieci vergini sagge che restano “pronte” perché “né il giorno né l’ora” è noto (Vangelo). Sant’Agostino, nelle Confessioni (libro XI), distingue tre “presenti”: memoria (passato), visione (presente) e attesa (futuro)[3]; l’attesa mantiene vivo il futuro, altrimenti l’orizzonte si restringe.
+
+L’attuale “esaurire sé stessi” in un “spaziotempo” tumultuoso rende silente il futuro, trasformandolo in minaccia di degrado. Poeti come Salvatore Toma descrivono una fine del mondo senza apocalisse, ma con una terra trasformata in prato verde popolato da animali, mentre la natura è stata violata e le anime innocenti tradite[6][7]. La speranza, radicata nel cuore, è l’unica forza capace di plasmare il fenomenico; la perseveranza è la tenacia dell’attesa (Rm 8,24‑25)[11]. Péguy immagina la Speranza come una bambina che guida Fede e Carità, mentre Gabriela Mistral parla della ricchezza del cuore come il centro di una rosa[9][10]. Il profeta, non indovino, annuncia l’amore, denuncia l’ingiustizia e mantiene viva la promessa, impedendo al presente di diventare l’unico futuro possibile. Isaia 43,18‑19 invita a non ricordare il passato ma a vedere il nuovo che germoglia ora, e Isaia 11,1‑2 descrive il germoglio dal “tronco di Iesse” (גֵּזַע, gézaʿ) come segno di speranza che il profeta deve far riconoscere, alimentando la possibilità del bene.
+
+Nel Vangelo di Luca (Lc 3,2‑6) la predicazione di Giovanni Battista rinnova la parola di Isaia (Is 40,3‑5): la conversione del cuore deve tradursi in una trasformazione concreta della realtà. Maria è la “maestra e madre” di questa postura: accoglie la profezia con abbandono totale e impegno attivo, e nel Magnificat (Lc 1,46‑55) la sua fede e umiltà fanno eco al messaggio profetico, rovesciando i potenti, innalzando gli umili e ricolmando gli affamati.
+
+Il testo invita a chiedersi se siamo ancora capaci di discernere la “parola di vita” o solo quella di morte, e se possiamo essere “come astri nel mondo” (Fil 2,15‑16)[14]. L’omelia di p. Vincenzo D’Adamo, ricordata dall’autrice, esorta a “lasciar passare in noi lo Spirito”, diventando strumenti luminosi della “gratuità del bene”. Paolo, nella prima lettera ai Corinzi (12,7‑11), elenca i carismi dello Spirito, ponendo la profezia al di sopra del dono delle lingue perché edifica l’assemblea (1 Cor 14:4‑5)[15].
+
+L’episodio di Emmaus (Lc 24,13‑35) mostra come l’intuito umano possa essere spento, ma l’illuminazione possa avvenire in modo repentino: i discepoli riconoscono Gesù nel gesto di spezzare il pane, e il loro cuore “arde” di nuova vita. Il racconto si collega a Isaia, alla “bambina Speranza” di Péguy e al “cuore ardente” di Emmaus, tutti esempi di profezia poetica. Clemente Rebora descrive la vigilanza come “tensione che non si allenta”, una pazienza che mantiene viva la relazione con l’attesa, preparando lo spazio per la “parola di vita”.
+
+L’autrice ringrazia p. Vincenzo D’Adamo, Maria Serlupi Crescenzi e i disegni di Guercino (1591‑1666).
+
+• Il profeta è chiamato a vigilare e a mantenere viva la speranza nel cuore, evitando che il presente diventi l’unico futuro.
+
+• La speranza è descritta come forza creativa e perseverante, collegata a immagini poetiche di Péguy e Mistral.
+
+• Maria incarna la risposta profetica: accoglienza totale della parola di Dio e trasformazione concreta della realtà.
+
+• L’omelia di p. Vincenzo D’Adamo e i carismi dello Spirito sottolineano la profezia come dono edificante per la comunità.
+
+• L’episodio di Emmaus evidenzia la rinascita del cuore attraverso la “parola di vita”, in continuità con la tradizione profetica.</description>
+      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Pangea | <strong>Ambito:</strong> <em>Cultura</em></p>
+    <hr>
+    <p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/017-1024x936.webp"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/017-1024x936.webp" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <p>Il profeta, dal greco <em>πρό + φημί</em>, è colui che, ispirato da Dio, “parla prima” del futuro leggendo il presente alla luce della promessa: “Nella speranza infatti siamo stati salvati… se speriamo quello che non vediamo, lo attendiamo con perseveranza”[1]. La sua virtù è la vigilanza, come le dieci vergini sagge che restano “pronte” perché “né il giorno né l’ora” è noto (Vangelo). Sant’Agostino, nelle <em>Confessioni</em> (libro XI), distingue tre “presenti”: memoria (passato), visione (presente) e attesa (futuro)[3]; l’attesa mantiene vivo il futuro, altrimenti l’orizzonte si restringe.</p>  
+
+<p>L’attuale “esaurire sé stessi” in un “spaziotempo” tumultuoso rende silente il futuro, trasformandolo in minaccia di degrado. Poeti come Salvatore Toma descrivono una fine del mondo senza apocalisse, ma con una terra trasformata in prato verde popolato da animali, mentre la natura è stata violata e le anime innocenti tradite[6][7]. La speranza, radicata nel cuore, è l’unica forza capace di plasmare il fenomenico; la perseveranza è la tenacia dell’attesa (Rm 8,24‑25)[11]. Péguy immagina la Speranza come una bambina che guida Fede e Carità, mentre Gabriela Mistral parla della ricchezza del cuore come il centro di una rosa[9][10]. Il profeta, non indovino, annuncia l’amore, denuncia l’ingiustizia e mantiene viva la promessa, impedendo al presente di diventare l’unico futuro possibile. Isaia 43,18‑19 invita a non ricordare il passato ma a vedere il nuovo che germoglia ora, e Isaia 11,1‑2 descrive il germoglio dal “tronco di Iesse” (גֵּזַע, gézaʿ) come segno di speranza che il profeta deve far riconoscere, alimentando la possibilità del bene.</p>  
+
+<p>Nel Vangelo di Luca (Lc 3,2‑6) la predicazione di Giovanni Battista rinnova la parola di Isaia (Is 40,3‑5): la conversione del cuore deve tradursi in una trasformazione concreta della realtà. Maria è la “maestra e madre” di questa postura: accoglie la profezia con abbandono totale e impegno attivo, e nel Magnificat (Lc 1,46‑55) la sua fede e umiltà fanno eco al messaggio profetico, rovesciando i potenti, innalzando gli umili e ricolmando gli affamati.</p>  
+
+<p>Il testo invita a chiedersi se siamo ancora capaci di discernere la “parola di vita” o solo quella di morte, e se possiamo essere “come astri nel mondo” (Fil 2,15‑16)[14]. L’omelia di p. Vincenzo D’Adamo, ricordata dall’autrice, esorta a “lasciar passare in noi lo Spirito”, diventando strumenti luminosi della “gratuità del bene”. Paolo, nella prima lettera ai Corinzi (12,7‑11), elenca i carismi dello Spirito, ponendo la profezia al di sopra del dono delle lingue perché edifica l’assemblea (1 Cor 14:4‑5)[15].</p>  
+
+<p>L’episodio di Emmaus (Lc 24,13‑35) mostra come l’intuito umano possa essere spento, ma l’illuminazione possa avvenire in modo repentino: i discepoli riconoscono Gesù nel gesto di spezzare il pane, e il loro cuore “arde” di nuova vita. Il racconto si collega a Isaia, alla “bambina Speranza” di Péguy e al “cuore ardente” di Emmaus, tutti esempi di profezia poetica. Clemente Rebora descrive la vigilanza come “tensione che non si allenta”, una pazienza che mantiene viva la relazione con l’attesa, preparando lo spazio per la “parola di vita”.</p>  
+
+<p>L’autrice ringrazia p. Vincenzo D’Adamo, Maria Serlupi Crescenzi e i disegni di Guercino (1591‑1666).</p>  
+
+<ol>
+<li>Il profeta è chiamato a vigilare e a mantenere viva la speranza nel cuore, evitando che il presente diventi l’unico futuro.</li>
+<li>La speranza è descritta come forza creativa e perseverante, collegata a immagini poetiche di Péguy e Mistral.</li>
+<li>Maria incarna la risposta profetica: accoglienza totale della parola di Dio e trasformazione concreta della realtà.</li>
+<li>L’omelia di p. Vincenzo D’Adamo e i carismi dello Spirito sottolineano la profezia come dono edificante per la comunità.</li>
+<li>L’episodio di Emmaus evidenzia la rinascita del cuore attraverso la “parola di vita”, in continuità con la tradizione profetica.</li>
+</ol>
+    <p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/Guercino_-_An_Angel_early_17th_century_-_MeisterDrucke-1167360.jpg"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/Guercino_-_An_Angel_early_17th_century_-_MeisterDrucke-1167360.jpg" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/13786_3-1024x736.jpg"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/13786_3-1024x736.jpg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <hr>
+    <p><a href="https://www.pangea.news/speranza-profezia-isabella-bignozzi/">Leggi originale su Pangea &rarr;</a></p></div>]]></content:encoded>
+      <guid isPermaLink="false">v18_https://www.pangea.news/speranza-profezia-isabella-bignozzi/</guid>
+      <enclosure url="https://www.pangea.news/pan/wp-content/uploads/2026/12/017-1024x936.webp" length="0" type="image/webp"/>
+      <pubDate>Fri, 18 Dec 2026 14:56:55 +0000</pubDate>
+      <media:group>
+        <media:content url="https://www.pangea.news/pan/wp-content/uploads/2026/12/017-1024x936.webp" type="image/webp" medium="image"/>
+        <media:thumbnail url="https://www.pangea.news/pan/wp-content/uploads/2026/12/017-1024x936.webp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Pangea: Buona fortuna! Ovvero: sull’arte della perseveranza</title>
+      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/3288141a49e9bd29.html</link>
+      <description>Le notizie più importanti tendono a comparire proprio nei momenti di “culmine della disperazione”, come osserva Cioran. Dopo periodi prolungati di sventure, una telefonata, una lettera o un incontro fortuito possono cancellare in un attimo il cumulo di disgrazie, inducendo a credere che fosse necessario attraversare quel “deserto” per raggiungere la “terra promessa”.
+
+Questa percezione di un destino provvidenziale è in realtà il risultato di un fatto statistico : gli eventi ordinari e deludenti sono più frequenti di quelli straordinariamente felici, perciò i secondi sembrano interrompere una sequenza altrimenti interminabile.
+
+Nel film The Founder , che narra l’ascesa di Ray Kroc e di McDonald’s, la perseveranza è celebrata come qualità suprema, indispensabile al talento, al genio e all’istruzione. Tuttavia, il cinema tende a mostrare solo i casi di successo, trascurando chi ha perseverato ma è morto in miseria.
+
+La perseveranza ha anche una base razionale : le nostre azioni, decisioni e persino errori modificano il contesto in cui il caso può operare. Uno scrittore che ha prodotto dieci romanzi ha più probabilità di ottenere un successo letterario rispetto a chi ne ha scritto nessuno, ma non necessariamente più di chi ne ha scritto uno solo.
+
+Il lavoro genera nuove idee, iniziative e occasioni, spesso portando a obiettivi diversi da quelli prefissati. La fortuna, pur avendo un peso enorme, non rende inutile l’ingegno; al contrario, il rapporto tra ingegno e fortuna risulta più interessante. La separazione netta tra caso e volontà è un errore: ogni azione, per quanto piccola, influisce sul numero e sulla natura degli eventi futuri.
+
+Non è necessario immaginare un burattinaio o un orologiaio che controlli la nostra vita; basta riconoscere che da un numero incalcolabile di circostanze, molte create da noi stessi, può emergere qualcosa di inatteso. Quando finalmente arriverà la telefonata attesa da vent’anni, potremmo attribuirla a un intervento divino, ma più semplicemente avremo dato al caso vent’anni di occasioni.
+
+• Le buone notizie spesso emergono nei momenti di massima disperazione, creando l’illusione di un destino provvidenziale.
+
+• La perseveranza è celebrata come qualità suprema, ma il suo valore è anche razionale: le azioni nostre influenzano le probabilità di eventi favorevoli.
+
+• Il lavoro e le iniziative generano nuove idee e opportunità, spesso diverse da quelle originariamente perseguite.
+
+• Fortuna e ingegno sono interconnessi; attribuire tutto al merito o alla sfortuna è un espediente per mantenere una buona opinione di sé.
+
+• Separare caso e volontà è errato: ogni nostra azione modifica il contesto futuro, rendendo possibile l’emergere di eventi inattesi.</description>
+      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Pangea | <strong>Ambito:</strong> <em>Cultura</em></p>
+    <hr>
+    <p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/the-founder.jpg"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/the-founder.jpg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <p>Le notizie più importanti tendono a comparire proprio nei momenti di “culmine della disperazione”, come osserva Cioran. Dopo periodi prolungati di sventure, una telefonata, una lettera o un incontro fortuito possono cancellare in un attimo il cumulo di disgrazie, inducendo a credere che fosse necessario attraversare quel “deserto” per raggiungere la “terra promessa”.</p>  
+<p>Questa percezione di un destino provvidenziale è in realtà il risultato di un <strong>fatto statistico</strong>: gli eventi ordinari e deludenti sono più frequenti di quelli straordinariamente felici, perciò i secondi sembrano interrompere una sequenza altrimenti interminabile.</p>  
+<p>Nel film <em>The Founder</em>, che narra l’ascesa di Ray Kroc e di McDonald’s, la perseveranza è celebrata come qualità suprema, indispensabile al talento, al genio e all’istruzione. Tuttavia, il cinema tende a mostrare solo i casi di successo, trascurando chi ha perseverato ma è morto in miseria.</p>  
+<p>La perseveranza ha anche una base <strong>razionale</strong>: le nostre azioni, decisioni e persino errori modificano il contesto in cui il caso può operare. Uno scrittore che ha prodotto dieci romanzi ha più probabilità di ottenere un successo letterario rispetto a chi ne ha scritto nessuno, ma non necessariamente più di chi ne ha scritto uno solo.</p>  
+<p>Il lavoro genera nuove idee, iniziative e occasioni, spesso portando a obiettivi diversi da quelli prefissati. La fortuna, pur avendo un peso enorme, non rende inutile l’ingegno; al contrario, il rapporto tra ingegno e fortuna risulta più interessante. La separazione netta tra caso e volontà è un errore: ogni azione, per quanto piccola, influisce sul numero e sulla natura degli eventi futuri.</p>  
+<p>Non è necessario immaginare un burattinaio o un orologiaio che controlli la nostra vita; basta riconoscere che da un numero incalcolabile di circostanze, molte create da noi stessi, può emergere qualcosa di inatteso. Quando finalmente arriverà la telefonata attesa da vent’anni, potremmo attribuirla a un intervento divino, ma più semplicemente avremo dato al caso vent’anni di occasioni.</p>  
+<ol>
+<li>Le buone notizie spesso emergono nei momenti di massima disperazione, creando l’illusione di un destino provvidenziale.</li>
+<li>La perseveranza è celebrata come qualità suprema, ma il suo valore è anche razionale: le azioni nostre influenzano le probabilità di eventi favorevoli.</li>
+<li>Il lavoro e le iniziative generano nuove idee e opportunità, spesso diverse da quelle originariamente perseguite.</li>
+<li>Fortuna e ingegno sono interconnessi; attribuire tutto al merito o alla sfortuna è un espediente per mantenere una buona opinione di sé.</li>
+<li>Separare caso e volontà è errato: ogni nostra azione modifica il contesto futuro, rendendo possibile l’emergere di eventi inattesi.</li>
+</ol>
+    <p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/Mistici.png"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/Mistici.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/09/image001-2.png"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/09/image001-2.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/06/mockup-briganti.png"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/06/mockup-briganti.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/05/IMG_1138.png"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/05/IMG_1138.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/03/thompsonmockup.png"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/03/thompsonmockup.png" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/Fox_Hunt_1893_Winslow_Homer.jpg"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/Fox_Hunt_1893_Winslow_Homer.jpg" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://www.pangea.news/pan/wp-content/uploads/2026/12/Anton_Graff_-_Friedrich_Schiller.jpg"><img src="https://www.pangea.news/pan/wp-content/uploads/2026/12/Anton_Graff_-_Friedrich_Schiller.jpg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <hr>
+    <p><a href="https://www.pangea.news/fortuna-perseveranza-gianluca-barbera/">Leggi originale su Pangea &rarr;</a></p></div>]]></content:encoded>
+      <guid isPermaLink="false">v18_https://www.pangea.news/fortuna-perseveranza-gianluca-barbera/</guid>
+      <enclosure url="https://www.pangea.news/pan/wp-content/uploads/2026/12/the-founder.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 18 Dec 2026 14:57:12 +0000</pubDate>
+      <media:group>
+        <media:content url="https://www.pangea.news/pan/wp-content/uploads/2026/12/the-founder.jpg" type="image/jpeg" medium="image"/>
+        <media:thumbnail url="https://www.pangea.news/pan/wp-content/uploads/2026/12/the-founder.jpg"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Aeon: Le doule alla soglia</title>
+      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/bd7ab0038f9eb54b.html</link>
+      <description>Sunni Hart , ex doula e facilitatrice di breathwork, racconta, nel saggio “Le doule alla soglia”, le sue esperienze in più di quaranta nascite, mostrando come la vita continui a insistere su se stessa anche nei momenti più brevi e inusuali. Tra gli aneddoti più vividi vi sono il neonato che starnutisce al primo respiro, la coppia tatuata che partorisce al ritmo di psy‑trance, la donna che, dopo un primo parto con taglio di emergenza, nasce a casa il secondo figlio sanguinando più del dovuto ma uscendo dall’ambulanza trionfante, la donna che fuma una pipa in una yurta durante una tempesta, e il parto in posizione di breech con scarico simultaneo di feci. Queste scene surreali evidenziano come il principio del nascere sia vicino a ciò che la cultura contemporanea tende a ignorare.
+
+Hart individua due poli opposti del dibattito sulla nascita: da un lato la “gravidanza selvaggia” e il freebirth , praticati senza ecografie né assistenza medica; dall’altro il taglio cesareo programmato, eseguito da un team chirurgico. Entrambi i modelli non garantiscono esiti perfetti e, tra di essi, si è scatenata una “guerra” sul controllo del corpo femminile, sulla fiducia nella natura versus la gestione medica, e sulla sovranità della donna rispetto al rischio. Variabili culturali – razza, religione, situazione finanziaria, codice postale, esperienze pregresse – influenzano la percezione di sicurezza e la scelta del supporto durante il parto.
+
+In Australia, nel 2023, il 97 % dei parti avveniva in ospedale, con tre quarti in strutture pubbliche. Solo 1 su 10 donne aveva una doula o un’ostetrica di continuità, fattore che, secondo la prof.ssa Hannah Dahlen (Western Sydney University), dimezza la probabilità di percepire il parto come traumatico. L’inchiesta sul trauma del parto del New South Wales (2024) ha rilevato che il 28 % delle donne australiane subisce trauma e più del 10 % violenza ostetrica; circa 1 su 20 sviluppa PTSD post‑parto. Le strutture private mostrano un tasso di cesarei del 48 % contro il 33 % in quelle pubbliche, riflettendo differenze di età, rischio, preferenze e modalità di pagamento.
+
+Hart richiama l’opera di Robbie Davis‑Floyd (“Birth as an American Rite of Passage”, 1991), che descrive i rituali ospedalieri – sedia a rotelle, camice, rasatura, enema, posizione litotomica, episiotomia – come espressione di una cultura che vede le donne come pazienti, non partecipanti attive, privilegiando scienza, macchine, uomini e istituzioni. Sebbene negli ultimi anni siano emersi approcci più umanistici (sale parto con bagni, luce soffusa, possibilità di camminare, contatto pelle a pelle), i cambiamenti procedono lentamente. Le donne indigene australiane, tre volte più a rischio di mortalità materna, subiscono forme di razzismo medico, come il caso del 2026 di una donna aborigena incatenata a un letto durante un parto cesareo prematuro.
+
+Le Farm Midwives , ancora attive, chiamano le contrazioni “rushes” e contestano l’iper‑medicalizzazione del parto, presentando la nascita come un evento normale, persino sacro. Hart descrive una rivelazione personale: “se solo la gente sapesse cosa è possibile, il parto guarirebbe la terra”. Narra il percorso di una giovane donna che, dopo viaggi in India, esperienze psichedeliche e un desiderio di parto avvolto da candele, incenso e lenzuola morbide, è costretta a prenotare in ospedale a causa di mancanza di fondi e scetticismo dell’ostetrica. Dopo aver pagato un piano, la coppia organizza un parto domiciliare nell’agosto 2013 in una piccola casa californiana; il travaglio dura quattro ore, la stanza “si apre” come una grotta marina, e il neonato, inizialmente non respirante, viene asciugato e piange. Tre anni dopo, l’autrice diventa doula, spinta da un’ossessione per comprendere ogni aspetto del parto, dal fisico allo spirituale.
+
+La figura della doula è descritta come indefinita: “non prendo la pressione, non leggo il battito, non suturo”. Nessun organismo di registrazione stabilisce standard; la doula risponde solo alla propria etica, decidendo cosa dire al cliente e quando chiamare aiuto. Molte doule hanno vissuto parti traumatiche e vogliono mostrare alle donne le scelte sconosciute; altre, senza figli, desiderano stare “sulla soglia”. Il termine “doula” deriva dal greco *doulē* (colei che serve), ma la doula stessa si chiede cosa serva a lei. Jung descrive l’archetipo del “guaritore ferito”, che cura negli altri la ferita che porta dentro. La mancanza di formazione e supervisione rende il confine tra cura e manipolazione sottile.
+
+Il concetto di “birthkeeper”, coniato negli anni ’70 da Jeannine Parvati Baker , è stato ripreso da gruppi commerciali come la US‑based Free Birth Society, che dal 2018 ha incassato più di 13 milioni di dollari . Uno studio della Robert Gordon University (2024) ha mostrato che il freebirth è raramente la prima scelta, ma nasce da sfiducia nel sistema. Il caso di Stacey Warnecke (2025) a Melbourne, assistita da una birthkeeper pagata 6 000 AUD, evidenzia i rischi: dopo una grave emorragia, l’intervento tardivo dell’ambulanza non è riuscito a salvarla, mentre un’ostetrica registrata avrebbe potuto somministrare farmaci per fermare il sanguinamento. L’inchiesta ha rivelato che la birthkeeper aveva incoraggiato la resistenza al ricovero, sollevando interrogativi di perizia e possibile falsa testimonianza.
+
+Il modello di “grooming” si diffonde nella “wellness industry”: una donna ferita ascolta un podcast gratuito, poi paga per un gruppo più approfondito, infine frequenta una scuola che le insegna a trasmettere il messaggio, dipingendo medici e scansioni come nemici e trasformando ogni segnale di allarme in prova di resilienza, finché la chiamata d’aiuto non è più vista come fallimento.
+
+Hart partecipa a due freebirth – come doula, amica o “birthkeeper” – entrambe “piuttosto banali”, dimostrando che il parto può avvenire senza alcun intervento. Tuttavia il freebirth costringe chi vi partecipa a osservare, senza sussultare, ogni possibile causa di morte per la donna o il bambino. Descrive le manovre di emergenza (posizione a quattro zampe per prolasso del cordone, manovra di Gaskin per distocia della spalla, pressione manuale sull’utero per emorragia, respirazione neonatale entro un minuto) e sottolinea che non esiste una procedura per pre‑eclampsia, placenta previa o arresto cardiaco fetale.
+
+In Australia, dove Hart vive e lavora, il governo ha quasi escluso le levatrici dalle nascite a domicilio limitando l’assicurazione solo al 5 % delle levatrici autorizzate a prescrivere farmaci; dopo proteste nazionali la misura è stata respinta, una vittoria importante dato che le nascite a casa sono più che raddoppiate negli ultimi anni. Senza la levatrice, la colpa ricade sulla donna e su chi ha scelto di stare al suo fianco; non si può regolare una donna fuori dalla casa, anche se si tenta di regolare fuori il professionista responsabile.
+
+Molte donne ricorrono al freebirth dopo un parto ospedaliero percepito come non ascoltato o insicuro; altre vogliono proteggere una buona esperienza. Gli ormoni funzionano meglio in privacy, il travaglio rallenta se la donna si sente osservata e riprende quando è sola in una stanza che sente sua. In casa nessuno la esamina senza il suo consenso, a differenza dell’inchiesta sul trauma del parto che ha evidenziato mancanza di rispetto, coercizione e assenza di consenso. La donna che sceglie il freebirth pesa i propri rischi e quelli del bambino, ma assume anche le responsabilità che l’istituzione normalmente gestisce.
+
+Hart conclude che la soglia della gravidanza e del parto è il passaggio stesso, non il dolore o l’estasi. Un movimento nato da danni reali guarda alla porta del sacro, mentre il sistema medico guarda alla porta della morte. “What every birth deserves, I believe, is an empathetic witness, a skilled set of hands, escalation within reach and consent that is real”. La doula, non neutrale né parte di un terzo esercito, deve restare presente, offrire attenzione e non chiedere nulla alla donna; la sua presenza è quasi tutto il lavoro, e la sua continuità è possibile in ospedale, centro nascita o salotto. In questa “guerra” il bambino è la ragione e la madre è il terreno.
+
+• Le doule operano come “spazio terzo” neutrale , intervenendo sia in ospedale sia a domicilio, senza standard di registrazione ma guidate da etica personale.
+
+• In Australia, il 97 % dei parti avviene in ospedale e solo 1 su 10 donne ha una doula, fattore che dimezza il rischio di percepire il parto come traumatico.
+
+• Il freebirth è spesso una risposta di sfiducia al sistema medico , ma comporta rischi elevati e richiede che la donna gestisca emergenze normalmente affidate a professionisti.
+
+• Le politiche governative limitano le levatrici a domicilio , ma le proteste hanno preservato la possibilità di nascite a casa, evidenziando la tensione tra regolamentazione e autonomia femminile.
+
+• Il trauma ostetrico e la violenza medica colpiscono una percentuale significativa di donne, soprattutto nelle strutture private e tra le popolazioni indigene, alimentando il dibattito su controllo, rischio e consenso.</description>
+      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Aeon | <strong>Ambito:</strong> <em>Saggi</em></p>
+    <hr>
+    <p><a class="zoom" href="https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&amp;quality=75&amp;format=jpeg"><img src="https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&amp;quality=75&amp;format=jpeg" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <p><strong>Sunni Hart</strong>, ex doula e facilitatrice di breathwork, racconta, nel saggio “Le doule alla soglia”, le sue esperienze in più di quaranta nascite, mostrando come la vita continui a insistere su se stessa anche nei momenti più brevi e inusuali. Tra gli aneddoti più vividi vi sono il neonato che starnutisce al primo respiro, la coppia tatuata che partorisce al ritmo di psy‑trance, la donna che, dopo un primo parto con taglio di emergenza, nasce a casa il secondo figlio sanguinando più del dovuto ma uscendo dall’ambulanza trionfante, la donna che fuma una pipa in una yurta durante una tempesta, e il parto in posizione di breech con scarico simultaneo di feci. Queste scene surreali evidenziano come il principio del nascere sia vicino a ciò che la cultura contemporanea tende a ignorare.</p>  
+
+<p>Hart individua due poli opposti del dibattito sulla nascita: da un lato la “gravidanza selvaggia” e il <em>freebirth</em>, praticati senza ecografie né assistenza medica; dall’altro il taglio cesareo programmato, eseguito da un team chirurgico. Entrambi i modelli non garantiscono esiti perfetti e, tra di essi, si è scatenata una “guerra” sul controllo del corpo femminile, sulla fiducia nella natura versus la gestione medica, e sulla sovranità della donna rispetto al rischio. Variabili culturali – razza, religione, situazione finanziaria, codice postale, esperienze pregresse – influenzano la percezione di sicurezza e la scelta del supporto durante il parto.</p>  
+
+<p>In Australia, nel 2023, il <strong>97 %</strong> dei parti avveniva in ospedale, con tre quarti in strutture pubbliche. Solo <strong>1 su 10</strong> donne aveva una doula o un’ostetrica di continuità, fattore che, secondo la prof.ssa <strong>Hannah Dahlen</strong> (Western Sydney University), dimezza la probabilità di percepire il parto come traumatico. L’inchiesta sul trauma del parto del New South Wales (2024) ha rilevato che il <strong>28 %</strong> delle donne australiane subisce trauma e più del <strong>10 %</strong> violenza ostetrica; circa <strong>1 su 20</strong> sviluppa PTSD post‑parto. Le strutture private mostrano un tasso di cesarei del <strong>48 %</strong> contro il <strong>33 %</strong> in quelle pubbliche, riflettendo differenze di età, rischio, preferenze e modalità di pagamento.</p>  
+
+<p>Hart richiama l’opera di <strong>Robbie Davis‑Floyd</strong> (“Birth as an American Rite of Passage”, 1991), che descrive i rituali ospedalieri – sedia a rotelle, camice, rasatura, enema, posizione litotomica, episiotomia – come espressione di una cultura che vede le donne come pazienti, non partecipanti attive, privilegiando scienza, macchine, uomini e istituzioni. Sebbene negli ultimi anni siano emersi approcci più umanistici (sale parto con bagni, luce soffusa, possibilità di camminare, contatto pelle a pelle), i cambiamenti procedono lentamente. Le donne indigene australiane, tre volte più a rischio di mortalità materna, subiscono forme di razzismo medico, come il caso del 2026 di una donna aborigena incatenata a un letto durante un parto cesareo prematuro.</p>  
+
+<p>Le <strong>Farm Midwives</strong>, ancora attive, chiamano le contrazioni “rushes” e contestano l’iper‑medicalizzazione del parto, presentando la nascita come un evento normale, persino sacro. Hart descrive una rivelazione personale: “se solo la gente sapesse cosa è possibile, il parto guarirebbe la terra”. Narra il percorso di una giovane donna che, dopo viaggi in India, esperienze psichedeliche e un desiderio di parto avvolto da candele, incenso e lenzuola morbide, è costretta a prenotare in ospedale a causa di mancanza di fondi e scetticismo dell’ostetrica. Dopo aver pagato un piano, la coppia organizza un parto domiciliare nell’agosto 2013 in una piccola casa californiana; il travaglio dura quattro ore, la stanza “si apre” come una grotta marina, e il neonato, inizialmente non respirante, viene asciugato e piange. Tre anni dopo, l’autrice diventa doula, spinta da un’ossessione per comprendere ogni aspetto del parto, dal fisico allo spirituale.</p>  
+
+<p>La figura della doula è descritta come indefinita: “non prendo la pressione, non leggo il battito, non suturo”. Nessun organismo di registrazione stabilisce standard; la doula risponde solo alla propria etica, decidendo cosa dire al cliente e quando chiamare aiuto. Molte doule hanno vissuto parti traumatiche e vogliono mostrare alle donne le scelte sconosciute; altre, senza figli, desiderano stare “sulla soglia”. Il termine “doula” deriva dal greco *doulē* (colei che serve), ma la doula stessa si chiede cosa serva a lei. Jung descrive l’archetipo del “guaritore ferito”, che cura negli altri la ferita che porta dentro. La mancanza di formazione e supervisione rende il confine tra cura e manipolazione sottile.</p>  
+
+<p>Il concetto di “birthkeeper”, coniato negli anni ’70 da <strong>Jeannine Parvati Baker</strong>, è stato ripreso da gruppi commerciali come la US‑based Free Birth Society, che dal 2018 ha incassato più di <strong>13 milioni di dollari</strong>. Uno studio della <strong>Robert Gordon University</strong> (2024) ha mostrato che il freebirth è raramente la prima scelta, ma nasce da sfiducia nel sistema. Il caso di <strong>Stacey Warnecke</strong> (2025) a Melbourne, assistita da una birthkeeper pagata 6 000 AUD, evidenzia i rischi: dopo una grave emorragia, l’intervento tardivo dell’ambulanza non è riuscito a salvarla, mentre un’ostetrica registrata avrebbe potuto somministrare farmaci per fermare il sanguinamento. L’inchiesta ha rivelato che la birthkeeper aveva incoraggiato la resistenza al ricovero, sollevando interrogativi di perizia e possibile falsa testimonianza.</p>  
+
+<p>Il modello di “grooming” si diffonde nella “wellness industry”: una donna ferita ascolta un podcast gratuito, poi paga per un gruppo più approfondito, infine frequenta una scuola che le insegna a trasmettere il messaggio, dipingendo medici e scansioni come nemici e trasformando ogni segnale di allarme in prova di resilienza, finché la chiamata d’aiuto non è più vista come fallimento.</p>  
+
+<p>Hart partecipa a due freebirth – come doula, amica o “birthkeeper” – entrambe “piuttosto banali”, dimostrando che il parto può avvenire senza alcun intervento. Tuttavia il freebirth costringe chi vi partecipa a osservare, senza sussultare, ogni possibile causa di morte per la donna o il bambino. Descrive le manovre di emergenza (posizione a quattro zampe per prolasso del cordone, manovra di Gaskin per distocia della spalla, pressione manuale sull’utero per emorragia, respirazione neonatale entro un minuto) e sottolinea che non esiste una procedura per pre‑eclampsia, placenta previa o arresto cardiaco fetale.</p>  
+
+<p>In Australia, dove Hart vive e lavora, il governo ha quasi escluso le levatrici dalle nascite a domicilio limitando l’assicurazione solo al <strong>5 %</strong> delle levatrici autorizzate a prescrivere farmaci; dopo proteste nazionali la misura è stata respinta, una vittoria importante dato che le nascite a casa sono più che raddoppiate negli ultimi anni. Senza la levatrice, la colpa ricade sulla donna e su chi ha scelto di stare al suo fianco; non si può regolare una donna fuori dalla casa, anche se si tenta di regolare fuori il professionista responsabile.</p>  
+
+<p>Molte donne ricorrono al freebirth dopo un parto ospedaliero percepito come non ascoltato o insicuro; altre vogliono proteggere una buona esperienza. Gli ormoni funzionano meglio in privacy, il travaglio rallenta se la donna si sente osservata e riprende quando è sola in una stanza che sente sua. In casa nessuno la esamina senza il suo consenso, a differenza dell’inchiesta sul trauma del parto che ha evidenziato mancanza di rispetto, coercizione e assenza di consenso. La donna che sceglie il freebirth pesa i propri rischi e quelli del bambino, ma assume anche le responsabilità che l’istituzione normalmente gestisce.</p>  
+
+<p>Hart conclude che la soglia della gravidanza e del parto è il passaggio stesso, non il dolore o l’estasi. Un movimento nato da danni reali guarda alla porta del sacro, mentre il sistema medico guarda alla porta della morte. “What every birth deserves, I believe, is an empathetic witness, a skilled set of hands, escalation within reach and consent that is real”. La doula, non neutrale né parte di un terzo esercito, deve restare presente, offrire attenzione e non chiedere nulla alla donna; la sua presenza è quasi tutto il lavoro, e la sua continuità è possibile in ospedale, centro nascita o salotto. In questa “guerra” il bambino è la ragione e la madre è il terreno.</p>  
+
+<ol>  
+  <li><strong>Le doule operano come “spazio terzo” neutrale</strong>, intervenendo sia in ospedale sia a domicilio, senza standard di registrazione ma guidate da etica personale.</li>  
+  <li><strong>In Australia, il 97 % dei parti avviene in ospedale</strong> e solo 1 su 10 donne ha una doula, fattore che dimezza il rischio di percepire il parto come traumatico.</li>  
+  <li><strong>Il freebirth è spesso una risposta di sfiducia al sistema medico</strong>, ma comporta rischi elevati e richiede che la donna gestisca emergenze normalmente affidate a professionisti.</li>  
+  <li><strong>Le politiche governative limitano le levatrici a domicilio</strong>, ma le proteste hanno preservato la possibilità di nascite a casa, evidenziando la tensione tra regolamentazione e autonomia femminile.</li>  
+  <li><strong>Il trauma ostetrico e la violenza medica</strong> colpiscono una percentuale significativa di donne, soprattutto nelle strutture private e tra le popolazioni indigene, alimentando il dibattito su controllo, rischio e consenso.</li>  
+</ol>
+    <p><a class="zoom" href="https://images.aeonmedia.co/user_image_upload/ce26c7ac-c76a-4e34-b636-b71c2fafac8b/inset-ilsawynnehoelscher_12m_image10.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/user_image_upload/ce26c7ac-c76a-4e34-b636-b71c2fafac8b/inset-ilsawynnehoelscher_12m_image10.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/user_image_upload/4ab5f6cf-239d-4f61-b4cb-fc2fe334f978/inset-over-ilsawynnehoelscher_12m_image2.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/user_image_upload/4ab5f6cf-239d-4f61-b4cb-fc2fe334f978/inset-over-ilsawynnehoelscher_12m_image2.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/user_image_upload/24898d78-5421-4e5e-81e1-f5437230c67c/inset-sunni-hand-ilsawynnehoelscher_12m_image6.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/user_image_upload/24898d78-5421-4e5e-81e1-f5437230c67c/inset-sunni-hand-ilsawynnehoelscher_12m_image6.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/user_image_upload/2de904e1-4cc3-47be-b4d2-5b58af060553/inset-sunni-ilsawynnehoelscher_12m_image9.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/user_image_upload/2de904e1-4cc3-47be-b4d2-5b58af060553/inset-sunni-ilsawynnehoelscher_12m_image9.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/images/69d7dd0b-129d-425d-aaf0-50494fe3cac1/essay-final-gettyimages-151790533.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/images/69d7dd0b-129d-425d-aaf0-50494fe3cac1/essay-final-gettyimages-151790533.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/images/e9c7e241-f8f1-4f41-ac49-a0a4bf82645f/FINAL-Baby-shoes-ESSAY.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/images/e9c7e241-f8f1-4f41-ac49-a0a4bf82645f/FINAL-Baby-shoes-ESSAY.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p><p><a class="zoom" href="https://images.aeonmedia.co/images/532667b9-c50a-4f82-bf81-2a298a34da81/essay-hayward-family-in-tasmania.jpg?width=3840&amp;quality=75&amp;format=auto"><img src="https://images.aeonmedia.co/images/532667b9-c50a-4f82-bf81-2a298a34da81/essay-hayward-family-in-tasmania.jpg?width=3840&amp;quality=75&amp;format=auto" referrerpolicy="no-referrer" style="max-width:100%"></a></p>
+    <hr>
+    <p><a href="https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness">Leggi originale su Aeon &rarr;</a></p></div>]]></content:encoded>
+      <guid isPermaLink="false">v18_https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness</guid>
+      <enclosure url="https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&amp;quality=75&amp;format=jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 18 Dec 2026 15:01:19 +0000</pubDate>
+      <media:group>
+        <media:content url="https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&amp;quality=75&amp;format=jpeg" type="image/jpeg" medium="image"/>
+        <media:thumbnail url="https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&amp;quality=75&amp;format=jpeg"/>
+      </media:group>
     </item>
   </channel>
 </rss>
