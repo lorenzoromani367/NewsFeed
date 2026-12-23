@@ -8,7 +8,35 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:26:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:57:34 +0000</lastBuildDate>
+    <item>
+      <title>Lo stile si può separare dal contenuto? Gli storici dell’art</title>
+      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/21f4cae672e6c5a8.html</link>
+      <description>Sintesi: Gli autori hanno sperimentato, con un modello LoRA addestrato sulle opere mature di Klimt, la possibilità di separare lo stile dal contenuto, ottenendo risultati che mostrano come lo stile si manifesti a strati: la superficie può essere trasportata su nuovi soggetti, mentre la parte più profonda rimane legata ai temi originari. L’articolo «Lo stile, l’imitazione, l’ibrido» è stato pubblicato su Itinera.
+
+• Gli storici dell’arte della scuola di Vienna discutevano già da più di un secolo la separazione tra stile e contenuto, ma senza poter fare esperimenti pratici.
+
+• Con Lorenzo Manera è stato addestrato un LoRA sulle opere mature di Klimt e gli sono stati chiesti soggetti mai dipinti da Klimt.
+
+• I risultati mostrano che la facciata di un grattacielo a New York diventa un mosaico klimtiano, una Ferrari è resa con pennellate e colori terrosi, mentre una bomba atomica scompare lasciando spazio a figure femminili sotto un’aureola dorata.
+
+• Si conclude che lo stile è fatto a strati: la superficie può separarsi e trasportarsi, come suggeriva Wölfflin, mentre la parte più profonda resta legata ai soggetti originari, in linea con le idee di Riegl.</description>
+      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Filosofia Stramba | <strong>Ambito:</strong> <em>Filosofia</em></p>
+    <hr>
+    
+    <p><strong>Sintesi:</strong> Gli autori hanno sperimentato, con un modello LoRA addestrato sulle opere mature di Klimt, la possibilità di separare lo stile dal contenuto, ottenendo risultati che mostrano come lo stile si manifesti a strati: la superficie può essere trasportata su nuovi soggetti, mentre la parte più profonda rimane legata ai temi originari. L’articolo «Lo stile, l’imitazione, l’ibrido» è stato pubblicato su Itinera.</p>
+<ol>
+<li>Gli storici dell’arte della scuola di Vienna discutevano già da più di un secolo la separazione tra stile e contenuto, ma senza poter fare esperimenti pratici.</li>
+<li>Con Lorenzo Manera è stato addestrato un LoRA sulle opere mature di Klimt e gli sono stati chiesti soggetti mai dipinti da Klimt.</li>
+<li>I risultati mostrano che la facciata di un grattacielo a New York diventa un mosaico klimtiano, una Ferrari è resa con pennellate e colori terrosi, mentre una bomba atomica scompare lasciando spazio a figure femminili sotto un’aureola dorata.</li>
+<li>Si conclude che lo stile è fatto a strati: la superficie può separarsi e trasportarsi, come suggeriva Wölfflin, mentre la parte più profonda resta legata ai soggetti originari, in linea con le idee di Riegl.</li>
+</ol>
+    
+    <hr>
+    <p><a href="https://t.me/filosofiastramba/1455">Leggi originale su Filosofia Stramba &rarr;</a></p></div>]]></content:encoded>
+      <guid isPermaLink="false">v18_https://t.me/filosofiastramba/1455</guid>
+      <pubDate>Wed, 23 Dec 2026 18:57:28 +0000</pubDate>
+    </item>
     <item>
       <title>Una parte della bolla dei data center potrebbe essere sempli</title>
       <link>https://lorenzoromani367.github.io/NewsFeed/articoli/f7d949deb5b832ca.html</link>
@@ -270,37 +298,6 @@ L’ultimo numero parte da una domanda: perché viviamo la conoscenza come una p
     <p><a href="https://t.me/filosofiastramba/1441">Leggi originale su Filosofia Stramba &rarr;</a></p></div>]]></content:encoded>
       <guid isPermaLink="false">v18_https://t.me/filosofiastramba/1441</guid>
       <pubDate>Tue, 01 Dec 2026 15:19:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oggi su Indiscreto è uscito questo articolo davvero molto be</title>
-      <link>https://lorenzoromani367.github.io/NewsFeed/articoli/d63376b7e0cbfa52.html</link>
-      <description>Oggi è stato pubblicato su Indiscreto un articolo sulla guerra in generale e sull’Ucraina, scritto da chi la vive.
-
-L’autore lo definisce molto intelligente e commovente e lo consiglia ai lettori.
-
-• Articolo pubblicato su Indiscreto.
-
-• Tratta della guerra in generale e del conflitto in Ucraina.
-
-• Scritto da chi la vive.
-
-• Considerato intelligente, commovente e consigliato, con link all’articolo.</description>
-      <content:encoded><![CDATA[<div><p><strong>FONTE:</strong> Filosofia Stramba | <strong>Ambito:</strong> <em>Filosofia</em></p>
-    <hr>
-    
-    <p>Oggi è stato pubblicato su <strong>Indiscreto</strong> un articolo sulla guerra in generale e sull’Ucraina, scritto da chi la vive.</p>
-<p>L’autore lo definisce molto intelligente e commovente e lo consiglia ai lettori.</p>
-<ol>
-<li>Articolo pubblicato su Indiscreto.</li>
-<li>Tratta della guerra in generale e del conflitto in Ucraina.</li>
-<li>Scritto da chi la vive.</li>
-<li>Considerato intelligente, commovente e consigliato, con link all’articolo.</li>
-</ol>
-    
-    <hr>
-    <p><a href="https://t.me/filosofiastramba/1440">Leggi originale su Filosofia Stramba &rarr;</a></p></div>]]></content:encoded>
-      <guid isPermaLink="false">v18_https://t.me/filosofiastramba/1440</guid>
-      <pubDate>Mon, 30 Nov 2026 21:03:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
